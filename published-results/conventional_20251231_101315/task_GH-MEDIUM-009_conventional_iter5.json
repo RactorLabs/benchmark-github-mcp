@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-009",
+  "task_name": "Get merged PR title (MCP servers)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of pull request #3140 in the repository modelcontextprotocol/servers?",
+        "final_response": "fix: use --frozen instead of --locked in release workflow",
+        "metrics": {
+          "input_tokens": 9953,
+          "output_tokens": 149,
+          "total_tokens": 10102,
+          "cost": 0.013931,
+          "latency_seconds": 3.6167490482330322,
+          "dirt_kb": 123.3447265625,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6063,
+              "output_tokens": 35,
+              "total_tokens": 6098,
+              "cost_usd": 0.007929,
+              "request_bytes": 26454,
+              "response_bytes": 113,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1966,
+              "output_tokens": 92,
+              "total_tokens": 2058,
+              "cost_usd": 0.003377,
+              "request_bytes": 6842,
+              "response_bytes": 343,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1924,
+              "output_tokens": 22,
+              "total_tokens": 1946,
+              "cost_usd": 0.002625,
+              "request_bytes": 6765,
+              "response_bytes": 57,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 39.62,
+            "tool_kb": 24.279999999999998,
+            "langsmith_kb": 59.43
+          }
+        }
+      }
+    ],
+    "total_tokens": 10102,
+    "total_cost": 0.013931,
+    "total_latency_seconds": 3.6167490482330322
+  },
+  "total_metrics": {
+    "total_tokens": 10102,
+    "total_cost": 0.013931,
+    "total_latency_seconds": 8.210728,
+    "execution_tokens": 10102,
+    "execution_cost": 0.013931
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "fix: use --frozen instead of --locked in release workflow",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "fix: use --frozen instead of --locked in release workflow",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:27:52.676833"
+}

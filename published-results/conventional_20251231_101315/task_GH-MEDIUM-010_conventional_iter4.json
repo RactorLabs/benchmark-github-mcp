@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-010",
+  "task_name": "Get closed issue author (courses)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created issue #79 in the repository anthropics/courses?",
+        "final_response": "hesreallyhim",
+        "metrics": {
+          "input_tokens": 14656,
+          "output_tokens": 136,
+          "total_tokens": 14792,
+          "cost": 0.01968,
+          "latency_seconds": 4.552435874938965,
+          "dirt_kb": 171.4296875,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6057,
+              "output_tokens": 33,
+              "total_tokens": 6090,
+              "cost_usd": 0.007901,
+              "request_bytes": 26426,
+              "response_bytes": 95,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 4320,
+              "output_tokens": 91,
+              "total_tokens": 4411,
+              "cost_usd": 0.00631,
+              "request_bytes": 15106,
+              "response_bytes": 353,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 4279,
+              "output_tokens": 12,
+              "total_tokens": 4291,
+              "cost_usd": 0.005469,
+              "request_bytes": 15040,
+              "response_bytes": 12,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 55.7,
+            "tool_kb": 32.19,
+            "langsmith_kb": 83.54
+          }
+        }
+      }
+    ],
+    "total_tokens": 14792,
+    "total_cost": 0.01968,
+    "total_latency_seconds": 4.552435874938965
+  },
+  "total_metrics": {
+    "total_tokens": 14792,
+    "total_cost": 0.01968,
+    "total_latency_seconds": 9.247384,
+    "execution_tokens": 14792,
+    "execution_cost": 0.01968
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "hesreallyhim",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "hesreallyhim",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:28:26.354410"
+}

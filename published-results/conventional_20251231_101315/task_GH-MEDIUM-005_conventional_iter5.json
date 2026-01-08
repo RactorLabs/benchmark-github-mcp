@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-005",
+  "task_name": "Get merged PR author (cookbook)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created pull request #331 in the repository anthropics/anthropic-cookbook?",
+        "final_response": "byigitt",
+        "metrics": {
+          "input_tokens": 10007,
+          "output_tokens": 160,
+          "total_tokens": 10167,
+          "cost": 0.014107999999999999,
+          "latency_seconds": 5.1447930335998535,
+          "dirt_kb": 120.5263671875,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6062,
+              "output_tokens": 56,
+              "total_tokens": 6118,
+              "cost_usd": 0.008137,
+              "request_bytes": 26445,
+              "response_bytes": 143,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1995,
+              "output_tokens": 92,
+              "total_tokens": 2087,
+              "cost_usd": 0.003414,
+              "request_bytes": 6369,
+              "response_bytes": 351,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1950,
+              "output_tokens": 12,
+              "total_tokens": 1962,
+              "cost_usd": 0.002557,
+              "request_bytes": 6292,
+              "response_bytes": 7,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 38.68,
+            "tool_kb": 23.83,
+            "langsmith_kb": 58.02
+          }
+        }
+      }
+    ],
+    "total_tokens": 10167,
+    "total_cost": 0.014107999999999999,
+    "total_latency_seconds": 5.1447930335998535
+  },
+  "total_metrics": {
+    "total_tokens": 10167,
+    "total_cost": 0.014107999999999999,
+    "total_latency_seconds": 9.786283,
+    "execution_tokens": 10167,
+    "execution_cost": 0.014107999999999999
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "byigitt",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "byigitt",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:24:43.636853"
+}

@@ -1,0 +1,122 @@
+{
+  "task_id": "GH-MEDIUM-009",
+  "task_name": "Get merged PR title (MCP servers)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of pull request #3140 in the repository modelcontextprotocol/servers?",
+        "final_response": "fix: use --frozen instead of --locked in release workflow",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "pull_request_read",
+              "arguments": {
+                "method": "get",
+                "owner": "modelcontextprotocol",
+                "repo": "servers",
+                "pull_number": 3140
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the title of a merged pull request.",
+          "extract": "title"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 374,
+          "output_tokens": 106,
+          "total_tokens": 10549,
+          "cost": 0.003347,
+          "latency_seconds": 29.174544095993042,
+          "dirt_kb": 14.37,
+          "tool_count": 16,
+          "llm_calls": 3,
+          "tool_calls": 16,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 9383,
+              "output_tokens": 686,
+              "total_tokens": 10069,
+              "cost_usd": 0.001819,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 255,
+              "output_tokens": 84,
+              "total_tokens": 339,
+              "cost_usd": 0.001159,
+              "request_bytes": 1005,
+              "response_bytes": 261,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 119,
+              "output_tokens": 22,
+              "total_tokens": 141,
+              "cost_usd": 0.000369,
+              "request_bytes": 500,
+              "response_bytes": 57,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.78,
+            "tool_kb": 9.93,
+            "langsmith_kb": 2.67,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "d0a0a286-8a9b-4757-bbbd-c2eea249e07e",
+          "sandbox_id": "5763c6b8-66c6-49b9-9e0a-badea84098ae",
+          "status": "completed",
+          "created_at": "2025-12-31T16:21:36+00:00",
+          "updated_at": "2025-12-31T16:21:39+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 10549,
+    "total_cost": 0.003347,
+    "total_latency_seconds": 29.174544095993042
+  },
+  "total_metrics": {
+    "total_tokens": 10549,
+    "total_cost": 0.003347,
+    "total_latency_seconds": 29.274917,
+    "execution_tokens": 10549,
+    "execution_cost": 0.003347
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "fix: use --frozen instead of --locked in release workflow",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "fix: use --frozen instead of --locked in release workflow",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T11:21:16.990386"
+}

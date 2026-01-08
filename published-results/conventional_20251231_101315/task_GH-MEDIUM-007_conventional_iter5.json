@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-007",
+  "task_name": "Get closed issue with bug label (MCP servers)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of issue #3118 in the repository modelcontextprotocol/servers?",
+        "final_response": "HTTP 500 when running agentgateway in docker container",
+        "metrics": {
+          "input_tokens": 10756,
+          "output_tokens": 143,
+          "total_tokens": 10899,
+          "cost": 0.014874,
+          "latency_seconds": 4.213254928588867,
+          "dirt_kb": 132.3447265625,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6062,
+              "output_tokens": 34,
+              "total_tokens": 6096,
+              "cost_usd": 0.007917,
+              "request_bytes": 26447,
+              "response_bytes": 107,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2368,
+              "output_tokens": 90,
+              "total_tokens": 2458,
+              "cost_usd": 0.00386,
+              "request_bytes": 8380,
+              "response_bytes": 344,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2326,
+              "output_tokens": 19,
+              "total_tokens": 2345,
+              "cost_usd": 0.003097,
+              "request_bytes": 8302,
+              "response_bytes": 54,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 42.61,
+            "tool_kb": 25.82,
+            "langsmith_kb": 63.92
+          }
+        }
+      }
+    ],
+    "total_tokens": 10899,
+    "total_cost": 0.014874,
+    "total_latency_seconds": 4.213254928588867
+  },
+  "total_metrics": {
+    "total_tokens": 10899,
+    "total_cost": 0.014874,
+    "total_latency_seconds": 8.762103,
+    "execution_tokens": 10899,
+    "execution_cost": 0.014874
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "HTTP 500 when running agentgateway in docker container",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "HTTP 500 when running agentgateway in docker container",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:26:16.954253"
+}

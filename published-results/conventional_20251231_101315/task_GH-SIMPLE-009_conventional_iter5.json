@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-SIMPLE-009",
+  "task_name": "Get merged PR title (langgraphjs)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of pull request #1830 in the repository langchain-ai/langgraphjs?",
+        "final_response": "chore: add trusted publishing",
+        "metrics": {
+          "input_tokens": 9708,
+          "output_tokens": 148,
+          "total_tokens": 9856,
+          "cost": 0.013615,
+          "latency_seconds": 4.839308738708496,
+          "dirt_kb": 118.94921875,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6064,
+              "output_tokens": 55,
+              "total_tokens": 6119,
+              "cost_usd": 0.00813,
+              "request_bytes": 26450,
+              "response_bytes": 139,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1844,
+              "output_tokens": 78,
+              "total_tokens": 1922,
+              "cost_usd": 0.003085,
+              "request_bytes": 6114,
+              "response_bytes": 287,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1800,
+              "output_tokens": 15,
+              "total_tokens": 1815,
+              "cost_usd": 0.0024,
+              "request_bytes": 6041,
+              "response_bytes": 29,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 38.14,
+            "tool_kb": 23.59,
+            "langsmith_kb": 57.22
+          }
+        }
+      }
+    ],
+    "total_tokens": 9856,
+    "total_cost": 0.013615,
+    "total_latency_seconds": 4.839308738708496
+  },
+  "total_metrics": {
+    "total_tokens": 9856,
+    "total_cost": 0.013615,
+    "total_latency_seconds": 9.399385,
+    "execution_tokens": 9856,
+    "execution_cost": 0.013615
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "chore: add trusted publishing",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "chore: add trusted publishing",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:20:19.779039"
+}

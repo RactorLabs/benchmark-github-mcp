@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-SIMPLE-010",
+  "task_name": "Get closed issue state (langgraphjs)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Is issue #1795 in the repository langchain-ai/langgraphjs open or closed?",
+        "final_response": "closed",
+        "metrics": {
+          "input_tokens": 9878,
+          "output_tokens": 139,
+          "total_tokens": 10017,
+          "cost": 0.013737,
+          "latency_seconds": 3.604886054992676,
+          "dirt_kb": 120.90625,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6062,
+              "output_tokens": 54,
+              "total_tokens": 6116,
+              "cost_usd": 0.008117,
+              "request_bytes": 26440,
+              "response_bytes": 133,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1930,
+              "output_tokens": 75,
+              "total_tokens": 2005,
+              "cost_usd": 0.003162,
+              "request_bytes": 6464,
+              "response_bytes": 267,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1886,
+              "output_tokens": 10,
+              "total_tokens": 1896,
+              "cost_usd": 0.002458,
+              "request_bytes": 6390,
+              "response_bytes": 6,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 38.769999999999996,
+            "tool_kb": 23.99,
+            "langsmith_kb": 58.15
+          }
+        }
+      }
+    ],
+    "total_tokens": 10017,
+    "total_cost": 0.013737,
+    "total_latency_seconds": 3.604886054992676
+  },
+  "total_metrics": {
+    "total_tokens": 10017,
+    "total_cost": 0.013737,
+    "total_latency_seconds": 8.183227,
+    "execution_tokens": 10017,
+    "execution_cost": 0.013737
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "closed",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "closed",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:20:38.033900"
+}

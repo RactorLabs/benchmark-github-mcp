@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-006",
+  "task_name": "Get commit message by SHA (cookbook)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the commit message for commit b058122 in anthropics/anthropic-cookbook?",
+        "final_response": "Merge branch 'henry/10-16-tool-search-tool-cookbook' into zh/adds-all-cookbooks",
+        "metrics": {
+          "input_tokens": 10803,
+          "output_tokens": 171,
+          "total_tokens": 10974,
+          "cost": 0.015214,
+          "latency_seconds": 4.039889812469482,
+          "dirt_kb": 124.7578125,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6064,
+              "output_tokens": 65,
+              "total_tokens": 6129,
+              "cost_usd": 0.00823,
+              "request_bytes": 26446,
+              "response_bytes": 155,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2396,
+              "output_tokens": 73,
+              "total_tokens": 2469,
+              "cost_usd": 0.003725,
+              "request_bytes": 7084,
+              "response_bytes": 262,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2343,
+              "output_tokens": 33,
+              "total_tokens": 2376,
+              "cost_usd": 0.003259,
+              "request_bytes": 6995,
+              "response_bytes": 79,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 40.059999999999995,
+            "tool_kb": 24.61,
+            "langsmith_kb": 60.09
+          }
+        }
+      }
+    ],
+    "total_tokens": 10974,
+    "total_cost": 0.015214,
+    "total_latency_seconds": 4.039889812469482
+  },
+  "total_metrics": {
+    "total_tokens": 10974,
+    "total_cost": 0.015214,
+    "total_latency_seconds": 8.590257,
+    "execution_tokens": 10974,
+    "execution_cost": 0.015214
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "Merge branch 'henry/10-16-tool-search-tool-cookbook' into zh/adds-all-cookbooks",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "Merge branch 'henry/10-16-tool-search-tool-cookbook' into zh/adds-all-cookbooks",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:25:33.384409"
+}

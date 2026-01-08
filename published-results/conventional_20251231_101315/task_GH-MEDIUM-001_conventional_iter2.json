@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-001",
+  "task_name": "Get commit message by SHA (SDK)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the commit message for commit 8f774a7 in anthropics/anthropic-sdk-python?",
+        "final_response": "fix(compat): update signatures of `model_dump` and `model_dump_json` for Pydantic v1",
+        "metrics": {
+          "input_tokens": 9928,
+          "output_tokens": 188,
+          "total_tokens": 10116,
+          "cost": 0.014289999999999999,
+          "latency_seconds": 4.3172619342803955,
+          "dirt_kb": 120.4609375,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6066,
+              "output_tokens": 66,
+              "total_tokens": 6132,
+              "cost_usd": 0.008242,
+              "request_bytes": 26448,
+              "response_bytes": 157,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1958,
+              "output_tokens": 90,
+              "total_tokens": 2048,
+              "cost_usd": 0.003348,
+              "request_bytes": 6309,
+              "response_bytes": 350,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1904,
+              "output_tokens": 32,
+              "total_tokens": 1936,
+              "cost_usd": 0.0027,
+              "request_bytes": 6218,
+              "response_bytes": 84,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 38.64,
+            "tool_kb": 23.86,
+            "langsmith_kb": 57.96
+          }
+        }
+      }
+    ],
+    "total_tokens": 10116,
+    "total_cost": 0.014289999999999999,
+    "total_latency_seconds": 4.3172619342803955
+  },
+  "total_metrics": {
+    "total_tokens": 10116,
+    "total_cost": 0.014289999999999999,
+    "total_latency_seconds": 8.898665,
+    "execution_tokens": 10116,
+    "execution_cost": 0.014289999999999999
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "fix(compat): update signatures of `model_dump` and `model_dump_json` for Pydantic v1",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "fix(compat): update signatures of `model_dump` and `model_dump_json` for Pydantic v1",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:21:22.097132"
+}

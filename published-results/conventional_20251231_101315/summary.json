@@ -1,0 +1,41 @@
+{
+  "total_tasks": 20,
+  "iterations_per_task": 5,
+  "total_executions": 100,
+  "completed_tasks": 20,
+  "successful_tasks": 20,
+  "failed_tasks": 0,
+  "completion_rate": 1.0,
+  "success_rate": 1.0,
+  "avg_accuracy": 1.0,
+  "total_tokens": 1129101,
+  "total_cost": 1.543968,
+  "total_latency_seconds": 929.469069,
+  "avg_tokens_per_task": 56455.05,
+  "avg_cost_per_task": 0.0771984,
+  "avg_latency_per_task": 46.47345345,
+  "execution_metrics": {
+    "total_tokens": 1129101,
+    "total_cost": 1.543968,
+    "percentage_of_total_tokens": 100.0,
+    "percentage_of_total_cost": 100.0
+  },
+  "by_level": {
+    "1": {
+      "count": 10,
+      "completion_rate": 1.0,
+      "success_rate": 1.0,
+      "avg_accuracy": 1.0,
+      "avg_tokens": 53401.5,
+      "avg_cost": 0.0732959
+    },
+    "2": {
+      "count": 10,
+      "completion_rate": 1.0,
+      "success_rate": 1.0,
+      "avg_accuracy": 1.0,
+      "avg_tokens": 59508.6,
+      "avg_cost": 0.0811009
+    }
+  }
+}

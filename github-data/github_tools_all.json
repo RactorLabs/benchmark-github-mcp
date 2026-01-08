@@ -1,0 +1,1149 @@
+[
+  {
+    "id": "d3dedb20-3a5a-437a-8858-0608cbd5f8ce",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_me",
+    "description": "Get details of the authenticated GitHub user. Use this when a request is about the user's own profile for GitHub. Or when information is missing to build other tool calls.",
+    "input_schema": null,
+    "output_schema": {
+      "properties": {
+        "user": {
+          "properties": {
+            "avatar_url": {
+              "type": "string"
+            },
+            "bio": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "company": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "created_at": {
+              "type": "string"
+            },
+            "email": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "html_url": {
+              "type": "string"
+            },
+            "id": {
+              "type": "integer"
+            },
+            "location": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "login": {
+              "type": "string"
+            },
+            "name": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "plan": {
+              "properties": {
+                "collaborators": {
+                  "type": "integer"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "private_repos": {
+                  "type": "integer"
+                },
+                "space": {
+                  "type": "integer"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "required": [
+            "id",
+            "login"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "user"
+      ],
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "7ad1928e-571f-440f-8919-36d38a4a29ed",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "issue_write",
+    "description": "Create a new or update an existing issue in a GitHub repository.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "88efedd3-eb3b-4acb-87ca-8bb3e8b0b8e3",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_team_members",
+    "description": "Get member usernames of a specific team in an organization. Limited to organizations accessible with current credentials",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "9156df89-afcb-41ba-b1ae-fedaeae858c6",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "pull_request_read",
+    "description": "Get information on a specific pull request in GitHub repository.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "91d0b45d-8995-4468-90b7-680bbdd732e8",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "search_issues",
+    "description": "Search for issues in GitHub repositories using issues search syntax already scoped to is:issue",
+    "input_schema": null,
+    "output_schema": {
+      "properties": {
+        "items": {
+          "items": {
+            "properties": {
+              "assignee": {
+                "properties": {
+                  "html_url": {
+                    "type": "string"
+                  },
+                  "login": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "assignees": {
+                "items": {
+                  "properties": {
+                    "html_url": {
+                      "type": "string"
+                    },
+                    "login": {
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "body": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "closed_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "comments": {
+                "type": "integer"
+              },
+              "created_at": {
+                "type": "string"
+              },
+              "html_url": {
+                "type": "string"
+              },
+              "id": {
+                "type": "integer"
+              },
+              "labels": {
+                "items": {
+                  "properties": {
+                    "color": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              "number": {
+                "type": "integer"
+              },
+              "pull_request": {
+                "properties": {
+                  "url": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "repository": {
+                "properties": {
+                  "full_name": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "repository_url": {
+                "type": "string"
+              },
+              "state": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "updated_at": {
+                "type": "string"
+              },
+              "user": {
+                "properties": {
+                  "html_url": {
+                    "type": "string"
+                  },
+                  "login": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "required": [
+              "id",
+              "number",
+              "title",
+              "state",
+              "html_url"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "next": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "next_page": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "next_token": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "total_count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "93df69b3-46a8-41a4-bbca-79e4adcc9bfb",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "list_pull_requests",
+    "description": "List pull requests in a GitHub repository. If the user specifies an author, then DO NOT use this tool and use the search_pull_requests tool instead.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "b2233bdd-521c-4930-857a-041b37412a2b",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "issue_read",
+    "description": "Get information about a specific issue in a GitHub repository.",
+    "input_schema": null,
+    "output_schema": {
+      "properties": {
+        "comments": {
+          "items": {
+            "properties": {
+              "body": {
+                "type": "string"
+              },
+              "created_at": {
+                "type": "string"
+              },
+              "id": {
+                "type": "integer"
+              },
+              "updated_at": {
+                "type": "string"
+              },
+              "user": {
+                "properties": {
+                  "html_url": {
+                    "type": "string"
+                  },
+                  "login": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "issue": {
+          "properties": {
+            "assignee": {
+              "properties": {
+                "html_url": {
+                  "type": "string"
+                },
+                "login": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            },
+            "body": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "closed_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "comments": {
+              "type": "integer"
+            },
+            "created_at": {
+              "type": "string"
+            },
+            "html_url": {
+              "type": "string"
+            },
+            "id": {
+              "type": "integer"
+            },
+            "labels": {
+              "items": {
+                "properties": {
+                  "color": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "number": {
+              "type": "integer"
+            },
+            "state": {
+              "type": "string"
+            },
+            "title": {
+              "type": "string"
+            },
+            "updated_at": {
+              "type": "string"
+            },
+            "user": {
+              "properties": {
+                "html_url": {
+                  "type": "string"
+                },
+                "login": {
+                  "type": "string"
+                }
+              },
+              "type": "object"
+            }
+          },
+          "required": [
+            "id",
+            "number",
+            "title",
+            "state",
+            "html_url"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "issue"
+      ],
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "bc7ad661-c3b8-4f27-8ea7-fd980a1c0766",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "list_branches",
+    "description": "List branches in a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "c85113bc-d76a-451f-9e89-c8fac3abe0fd",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_teams",
+    "description": "Get details of the teams the user is a member of. Limited to organizations accessible with current credentials",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "caa376e1-64b5-43cc-a120-e94154cc9d5f",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_latest_release",
+    "description": "Get the latest release in a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "72227f7b-174b-450e-8949-e6e8c34eb7dd",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "list_releases",
+    "description": "List releases in a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "d9398552-03cf-4bff-9468-20fe82b72dfa",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "search_users",
+    "description": "Find GitHub users by username, real name, or other profile information. Useful for locating developers, contributors, or team members.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "dffc6235-cf90-41a9-a853-69b9ff266429",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "add_comment_to_pending_review",
+    "description": "Add review comment to the requester's latest pending pull request review. A pending review needs to already exist to call this (check with the user if not sure).",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "e2f20912-426b-4dc3-88ab-8f22ef207f33",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "merge_pull_request",
+    "description": "Merge a pull request in a GitHub repository.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "e70a8afe-b28e-41e5-a953-4481d77e6965",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "update_pull_request",
+    "description": "Update an existing pull request in a GitHub repository.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "e94b6817-82b9-4800-a6f0-68cb4ee795d9",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "update_pull_request_branch",
+    "description": "Update the branch of a pull request with the latest changes from the base branch.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "ec506676-a61d-4b0a-b2c8-b5ff448194c2",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "create_pull_request",
+    "description": "Create a new pull request in a GitHub repository.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "ee997e1b-d4d8-4302-a0a6-4f5c611e6e3a",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "pull_request_review_write",
+    "description": "Create and/or submit, delete review of a pull request.\n\nAvailable methods:\n- create: Create a new review of a pull request. If \"event\" parameter is provided, the review is submitted. If \"event\" is omitted, a pending review is created.\n- submit_pending: Submit an existing pending review of a pull request. This requires that a pending review exists for the current user on the specified pull request. The \"body\" and \"event\" parameters are used when submitting the review.\n- delete_pending: Delete an existing pending review of a pull request. This requires that a pending review exists for the current user on the specified pull request.\n",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "f72e2faa-c2d2-424f-b9a5-fca88fa50f4a",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "assign_copilot_to_issue",
+    "description": "Assign Copilot to a specific issue in a GitHub repository.\n\nThis tool can help with the following outcomes:\n- a Pull Request created with source code changes to resolve the issue\n\n\nMore information can be found at:\n- https://docs.github.com/en/copilot/using-github-copilot/using-copilot-coding-agent-to-work-on-tasks/about-assigning-tasks-to-copilot\n",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "fe2bf692-57f9-4619-8a90-a3ab0bafe70c",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_release_by_tag",
+    "description": "Get a specific release by its tag name in a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "41b5ffa5-d1aa-48a6-a55d-3815f7e0c7aa",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_label",
+    "description": "Get a specific label from a repository.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "067620ef-f151-4bdf-9c64-97b4eb5ab3d9",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "delete_file",
+    "description": "Delete a file from a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "160fd432-802c-4f88-8aa1-5b8c973bc574",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "search_code",
+    "description": "Fast and precise code search across ALL GitHub repositories using GitHub's native search engine. Best for finding exact symbols, functions, classes, or specific code patterns.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "1b672237-49e0-4e94-a229-b1b31cdead3f",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "list_commits",
+    "description": "Get list of commits of a branch in a GitHub repository. Returns at least 30 results per page by default, but can return more if specified using the perPage parameter (up to 100).",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "28594bb5-4edb-4e5d-ba18-54c0db5444fc",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "create_or_update_file",
+    "description": "Create or update a single file in a GitHub repository. If updating, you must provide the SHA of the file you want to update. Use this tool to create or update a file in a GitHub repository remotely; do not use it for local file operations.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "29b38059-7784-4e6d-a293-1402b9d21388",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "list_issues",
+    "description": "List issues in a GitHub repository. For pagination, use the 'endCursor' from the previous response's 'pageInfo' in the 'after' parameter.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "29beafd9-8659-489c-90ea-d61f134db803",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "search_pull_requests",
+    "description": "Search for pull requests in GitHub repositories using issues search syntax already scoped to is:pr",
+    "input_schema": null,
+    "output_schema": {
+      "properties": {
+        "items": {
+          "items": {
+            "properties": {
+              "base": {
+                "properties": {
+                  "ref": {
+                    "type": "string"
+                  },
+                  "repo": {
+                    "properties": {
+                      "full_name": {
+                        "type": "string"
+                      },
+                      "html_url": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "sha": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "body": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "created_at": {
+                "type": "string"
+              },
+              "draft": {
+                "type": "boolean"
+              },
+              "head": {
+                "properties": {
+                  "ref": {
+                    "type": "string"
+                  },
+                  "repo": {
+                    "properties": {
+                      "full_name": {
+                        "type": "string"
+                      },
+                      "html_url": {
+                        "type": "string"
+                      }
+                    },
+                    "type": "object"
+                  },
+                  "sha": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "html_url": {
+                "type": "string"
+              },
+              "id": {
+                "type": "integer"
+              },
+              "merged_at": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "number": {
+                "type": "integer"
+              },
+              "state": {
+                "type": "string"
+              },
+              "title": {
+                "type": "string"
+              },
+              "updated_at": {
+                "type": "string"
+              },
+              "user": {
+                "properties": {
+                  "html_url": {
+                    "type": "string"
+                  },
+                  "login": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              }
+            },
+            "required": [
+              "id",
+              "number",
+              "title",
+              "state",
+              "html_url"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "next": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "next_page": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "next_token": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "total_count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "2c74b542-f62c-4b77-a26f-83590a55cb3e",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "search_repositories",
+    "description": "Find GitHub repositories by name, description, readme, topics, or other metadata. Perfect for discovering projects, finding examples, or locating specific repositories across GitHub.",
+    "input_schema": null,
+    "output_schema": {
+      "properties": {
+        "items": {
+          "items": {
+            "properties": {
+              "archived": {
+                "type": "boolean"
+              },
+              "default_branch": {
+                "type": "string"
+              },
+              "description": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "forks_count": {
+                "type": "integer"
+              },
+              "full_name": {
+                "type": "string"
+              },
+              "html_url": {
+                "type": "string"
+              },
+              "id": {
+                "type": "integer"
+              },
+              "language": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "name": {
+                "type": "string"
+              },
+              "open_issues_count": {
+                "type": "integer"
+              },
+              "owner": {
+                "properties": {
+                  "avatar_url": {
+                    "type": "string"
+                  },
+                  "html_url": {
+                    "type": "string"
+                  },
+                  "id": {
+                    "type": "integer"
+                  },
+                  "login": {
+                    "type": "string"
+                  }
+                },
+                "type": "object"
+              },
+              "private": {
+                "type": "boolean"
+              },
+              "stargazers_count": {
+                "type": "integer"
+              },
+              "topics": {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              "updated_at": {
+                "description": "ISO 8601 timestamp",
+                "type": "string"
+              },
+              "visibility": {
+                "type": "string"
+              },
+              "watchers_count": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "full_name",
+              "html_url"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "next": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "next_page": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "next_token": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "total_count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "items"
+      ],
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "35185b63-dd14-42c6-ae66-4af95b9e1ed8",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_file_contents",
+    "description": "Get the contents of a file or directory from a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "35cbd771-cd67-4218-896f-7c4801db2d79",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_tag",
+    "description": "Get details about a specific git tag in a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "0652d6bd-5cde-4014-9834-5d4254bde036",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "add_issue_comment",
+    "description": "Add a comment to a specific issue in a GitHub repository. Use this tool to add comments to pull requests as well (in this case pass pull request number as issue_number), but only if user is not asking specifically to add review comments.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "43708cbe-5b29-44be-bf09-bcc4ccb829f8",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "create_repository",
+    "description": "Create a new GitHub repository in your account or specified organization",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "453529e2-9ae9-4f90-8b5a-8db3ecca3d77",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "get_commit",
+    "description": "Get details for a commit from a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "5093eacc-fbc8-4407-b165-35d1624b324e",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "request_copilot_review",
+    "description": "Request a GitHub Copilot code review for a pull request. Use this for automated feedback on pull requests, usually before requesting a human reviewer.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "517678b7-3fb2-4127-b9bd-daa2c9228919",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "create_branch",
+    "description": "Create a new branch in a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "5302922b-dde1-453d-b0f3-5d35f89d84b0",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "list_tags",
+    "description": "List git tags in a GitHub repository",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "569ceb98-3a36-4202-bb00-4aad094d7b26",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "fork_repository",
+    "description": "Fork a GitHub repository to your account or specified organization",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "657f70ef-459a-4ce9-9cf9-5661d3fe1597",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "list_issue_types",
+    "description": "List supported issue types for repository owner (organization).",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "668b766c-c96f-4336-a9b0-b58345b6fbc0",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "sub_issue_write",
+    "description": "Add a sub-issue to a parent issue in a GitHub repository.",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  },
+  {
+    "id": "67f72700-cf9b-407d-8dea-6b2f398aa8e8",
+    "server_id": "d6a50254-2e3d-460b-b353-b379812c7c7f",
+    "server_name": "github",
+    "name": "push_files",
+    "description": "Push multiple files to a GitHub repository in a single commit",
+    "input_schema": null,
+    "output_schema": {
+      "additionalProperties": true,
+      "type": "object"
+    },
+    "metadata": null,
+    "version": null
+  }
+]

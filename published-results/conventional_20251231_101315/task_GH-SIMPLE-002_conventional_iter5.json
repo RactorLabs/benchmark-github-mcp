@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-SIMPLE-002",
+  "task_name": "Get closed issue author (SDK)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created issue #1099 in the repository anthropics/anthropic-sdk-python?",
+        "final_response": "rokoss21",
+        "metrics": {
+          "input_tokens": 12110,
+          "output_tokens": 131,
+          "total_tokens": 12241,
+          "cost": 0.016447,
+          "latency_seconds": 5.463857173919678,
+          "dirt_kb": 145.4541015625,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6061,
+              "output_tokens": 37,
+              "total_tokens": 6098,
+              "cost_usd": 0.007946,
+              "request_bytes": 26441,
+              "response_bytes": 110,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 3047,
+              "output_tokens": 82,
+              "total_tokens": 3129,
+              "cost_usd": 0.004629,
+              "request_bytes": 10658,
+              "response_bytes": 310,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 3002,
+              "output_tokens": 12,
+              "total_tokens": 3014,
+              "cost_usd": 0.003872,
+              "request_bytes": 10577,
+              "response_bytes": 8,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 46.980000000000004,
+            "tool_kb": 28.009999999999998,
+            "langsmith_kb": 70.46
+          }
+        }
+      }
+    ],
+    "total_tokens": 12241,
+    "total_cost": 0.016447,
+    "total_latency_seconds": 5.463857173919678
+  },
+  "total_metrics": {
+    "total_tokens": 12241,
+    "total_cost": 0.016447,
+    "total_latency_seconds": 10.539224,
+    "execution_tokens": 12241,
+    "execution_cost": 0.016447
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "rokoss21",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "rokoss21",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:14:42.549080"
+}

@@ -1,0 +1,133 @@
+{
+  "task_id": "GH-MEDIUM-008",
+  "task_name": "Get commit author by SHA (langgraphjs)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who authored commit e19e76c in langchain-ai/langgraphjs?",
+        "final_response": "David Duong",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "get_commit",
+              "arguments": {
+                "method": "get",
+                "owner": "langchain-ai",
+                "repo": "langgraphjs",
+                "ref": "e19e76c",
+                "sha": "e19e76c"
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the author name for a specific commit SHA.",
+          "extract": "commit.author"
+        },
+        "retry_count": 1,
+        "metrics": {
+          "input_tokens": 667,
+          "output_tokens": 119,
+          "total_tokens": 6025,
+          "cost": 0.003058,
+          "latency_seconds": 39.591233015060425,
+          "dirt_kb": 19.02,
+          "tool_count": 24,
+          "llm_calls": 4,
+          "tool_calls": 24,
+          "retry_count": 1,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4686,
+              "output_tokens": 553,
+              "total_tokens": 5239,
+              "cost_usd": 0.001035,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 251,
+              "output_tokens": 88,
+              "total_tokens": 339,
+              "cost_usd": 0.001194,
+              "request_bytes": 967,
+              "response_bytes": 255,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 272,
+              "output_tokens": 19,
+              "total_tokens": 291,
+              "cost_usd": 0.00053,
+              "request_bytes": 1015,
+              "response_bytes": 20,
+              "model_name": "gpt-5.1",
+              "operation": "parameter_inference"
+            },
+            {
+              "input_tokens": 144,
+              "output_tokens": 12,
+              "total_tokens": 156,
+              "cost_usd": 0.0003,
+              "request_bytes": 508,
+              "response_bytes": 11,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 2.71,
+            "tool_kb": 12.25,
+            "langsmith_kb": 4.07,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "280ce07f-3d0b-477b-882c-bb60f542a74f",
+          "sandbox_id": "d36ef7b5-9f95-437e-9a77-20e9f291b5ce",
+          "status": "completed",
+          "created_at": "2025-12-31T16:19:56+00:00",
+          "updated_at": "2025-12-31T16:19:58+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 6025,
+    "total_cost": 0.003058,
+    "total_latency_seconds": 39.591233015060425
+  },
+  "total_metrics": {
+    "total_tokens": 6025,
+    "total_cost": 0.003058,
+    "total_latency_seconds": 39.691298,
+    "execution_tokens": 6025,
+    "execution_cost": 0.003058
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "David Duong",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "David Duong",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T11:19:26.633047"
+}

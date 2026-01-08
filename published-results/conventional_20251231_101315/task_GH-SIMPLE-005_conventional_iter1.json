@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-SIMPLE-005",
+  "task_name": "Get merged PR author (SDK)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created pull request #1086 in the repository anthropics/anthropic-sdk-python?",
+        "final_response": "karpetrosyan",
+        "metrics": {
+          "input_tokens": 10073,
+          "output_tokens": 143,
+          "total_tokens": 10216,
+          "cost": 0.014021,
+          "latency_seconds": 4.48381781578064,
+          "dirt_kb": 121.5673828125,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6062,
+              "output_tokens": 38,
+              "total_tokens": 6100,
+              "cost_usd": 0.007957,
+              "request_bytes": 26448,
+              "response_bytes": 116,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2028,
+              "output_tokens": 92,
+              "total_tokens": 2120,
+              "cost_usd": 0.003455,
+              "request_bytes": 6561,
+              "response_bytes": 343,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1983,
+              "output_tokens": 13,
+              "total_tokens": 1996,
+              "cost_usd": 0.002609,
+              "request_bytes": 6481,
+              "response_bytes": 12,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 39.02,
+            "tool_kb": 24.01,
+            "langsmith_kb": 58.54
+          }
+        }
+      }
+    ],
+    "total_tokens": 10216,
+    "total_cost": 0.014021,
+    "total_latency_seconds": 4.48381781578064
+  },
+  "total_metrics": {
+    "total_tokens": 10216,
+    "total_cost": 0.014021,
+    "total_latency_seconds": 9.223672,
+    "execution_tokens": 10216,
+    "execution_cost": 0.014021
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "karpetrosyan",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "karpetrosyan",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:16:28.828219"
+}

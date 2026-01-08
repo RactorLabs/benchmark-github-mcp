@@ -1,0 +1,138 @@
+{
+  "task_id": "GH-MEDIUM-004",
+  "task_name": "Get commit author by SHA (MCP servers)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who authored commit 70feb6f in modelcontextprotocol/servers?",
+        "final_response": "cliffhall",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "get_commit",
+              "arguments": {
+                "method": "get",
+                "owner": "modelcontextprotocol",
+                "repo": "servers",
+                "ref": "70feb6f",
+                "sha": "70feb6f"
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the author name for a specific commit SHA.",
+          "extract": "commit.author.name"
+        },
+        "retry_count": 1,
+        "metrics": {
+          "input_tokens": 623,
+          "output_tokens": 116,
+          "total_tokens": 5736,
+          "cost": 0.002825,
+          "latency_seconds": 40.32093787193298,
+          "dirt_kb": 18.83,
+          "tool_count": 22,
+          "llm_calls": 4,
+          "tool_calls": 22,
+          "retry_count": 1,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4694,
+              "output_tokens": 303,
+              "total_tokens": 4997,
+              "cost_usd": 0.000886,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 250,
+              "output_tokens": 86,
+              "total_tokens": 336,
+              "cost_usd": 0.001173,
+              "request_bytes": 971,
+              "response_bytes": 264,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 268,
+              "output_tokens": 18,
+              "total_tokens": 286,
+              "cost_usd": 0.000515,
+              "request_bytes": 1023,
+              "response_bytes": 20,
+              "model_name": "gpt-5.1",
+              "operation": "parameter_inference"
+            },
+            {
+              "input_tokens": 105,
+              "output_tokens": 12,
+              "total_tokens": 117,
+              "cost_usd": 0.000251,
+              "request_bytes": 425,
+              "response_bytes": 9,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 2.65,
+            "tool_kb": 12.21,
+            "langsmith_kb": 3.97,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "91b8561e-7818-44f7-a7d3-2ba65dacd92c",
+          "sandbox_id": "e78d1647-eee8-4e3c-af51-90e4054d12e2",
+          "status": "completed",
+          "created_at": "2025-12-31T16:05:09+00:00",
+          "updated_at": "2025-12-31T16:05:11+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 5736,
+    "total_cost": 0.002825,
+    "total_latency_seconds": 40.32093787193298
+  },
+  "total_metrics": {
+    "total_tokens": 29111,
+    "total_cost": 0.014058999999999999,
+    "total_latency_seconds": 212.59860700000002,
+    "execution_tokens": 29111,
+    "execution_cost": 0.014058999999999999,
+    "avg_tokens_per_iteration": 5822,
+    "avg_cost_per_iteration": 0.0028117999999999997,
+    "avg_latency_per_iteration": 42.5197214
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "cliffhall",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "cliffhall",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T11:04:38.856042",
+  "iterations": 5,
+  "success_rate_across_iterations": 1.0
+}

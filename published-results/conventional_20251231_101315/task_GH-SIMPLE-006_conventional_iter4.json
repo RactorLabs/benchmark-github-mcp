@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-SIMPLE-006",
+  "task_name": "Get merged PR state (courses)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Is pull request #101 in the repository anthropics/courses open or closed?",
+        "final_response": "closed",
+        "metrics": {
+          "input_tokens": 9693,
+          "output_tokens": 140,
+          "total_tokens": 9833,
+          "cost": 0.013516,
+          "latency_seconds": 5.4229817390441895,
+          "dirt_kb": 118.0126953125,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6060,
+              "output_tokens": 34,
+              "total_tokens": 6094,
+              "cost_usd": 0.007915,
+              "request_bytes": 26440,
+              "response_bytes": 102,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1837,
+              "output_tokens": 96,
+              "total_tokens": 1933,
+              "cost_usd": 0.003256,
+              "request_bytes": 5948,
+              "response_bytes": 361,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1796,
+              "output_tokens": 10,
+              "total_tokens": 1806,
+              "cost_usd": 0.002345,
+              "request_bytes": 5882,
+              "response_bytes": 6,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 37.83,
+            "tool_kb": 23.43,
+            "langsmith_kb": 56.75
+          }
+        }
+      }
+    ],
+    "total_tokens": 9833,
+    "total_cost": 0.013516,
+    "total_latency_seconds": 5.4229817390441895
+  },
+  "total_metrics": {
+    "total_tokens": 9833,
+    "total_cost": 0.013516,
+    "total_latency_seconds": 9.974714,
+    "execution_tokens": 9833,
+    "execution_cost": 0.013516
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "closed",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "closed",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:17:43.657063"
+}

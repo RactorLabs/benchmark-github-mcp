@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-SIMPLE-007",
+  "task_name": "Get closed issue title (MCP servers)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of issue #3128 in the repository modelcontextprotocol/servers?",
+        "final_response": "Jira MCP: Return media collection ID from attach_file_to_issue for proper ADF embedding",
+        "metrics": {
+          "input_tokens": 9506,
+          "output_tokens": 137,
+          "total_tokens": 9643,
+          "cost": 0.013252,
+          "latency_seconds": 11.899173021316528,
+          "dirt_kb": 118.2099609375,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6062,
+              "output_tokens": 34,
+              "total_tokens": 6096,
+              "cost_usd": 0.007917,
+              "request_bytes": 26447,
+              "response_bytes": 107,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1743,
+              "output_tokens": 76,
+              "total_tokens": 1819,
+              "cost_usd": 0.002939,
+              "request_bytes": 5974,
+              "response_bytes": 278,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1701,
+              "output_tokens": 27,
+              "total_tokens": 1728,
+              "cost_usd": 0.002396,
+              "request_bytes": 5896,
+              "response_bytes": 87,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 37.88,
+            "tool_kb": 23.509999999999998,
+            "langsmith_kb": 56.82
+          }
+        }
+      }
+    ],
+    "total_tokens": 9643,
+    "total_cost": 0.013252,
+    "total_latency_seconds": 11.899173021316528
+  },
+  "total_metrics": {
+    "total_tokens": 9643,
+    "total_cost": 0.013252,
+    "total_latency_seconds": 16.425558,
+    "execution_tokens": 9643,
+    "execution_cost": 0.013252
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "Jira MCP: Return media collection ID from attach_file_to_issue for proper ADF embedding",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "Jira MCP: Return media collection ID from attach_file_to_issue for proper ADF embedding",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:18:39.420995"
+}

@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-003",
+  "task_name": "Get commit message by SHA (courses)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the commit message for commit 4269117 in anthropics/courses?",
+        "final_response": "FIX: fix typo",
+        "metrics": {
+          "input_tokens": 10580,
+          "output_tokens": 170,
+          "total_tokens": 10750,
+          "cost": 0.014924999999999999,
+          "latency_seconds": 5.314010143280029,
+          "dirt_kb": 122.154296875,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6061,
+              "output_tokens": 50,
+              "total_tokens": 6111,
+              "cost_usd": 0.008076,
+              "request_bytes": 26435,
+              "response_bytes": 118,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2284,
+              "output_tokens": 107,
+              "total_tokens": 2391,
+              "cost_usd": 0.003925,
+              "request_bytes": 6621,
+              "response_bytes": 402,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2235,
+              "output_tokens": 13,
+              "total_tokens": 2248,
+              "cost_usd": 0.002924,
+              "request_bytes": 6543,
+              "response_bytes": 13,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 39.190000000000005,
+            "tool_kb": 24.169999999999998,
+            "langsmith_kb": 58.79
+          }
+        }
+      }
+    ],
+    "total_tokens": 10750,
+    "total_cost": 0.014924999999999999,
+    "total_latency_seconds": 5.314010143280029
+  },
+  "total_metrics": {
+    "total_tokens": 10750,
+    "total_cost": 0.014924999999999999,
+    "total_latency_seconds": 9.806065,
+    "execution_tokens": 10750,
+    "execution_cost": 0.014924999999999999
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "FIX: fix typo",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "FIX: fix typo",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:22:45.730781"
+}

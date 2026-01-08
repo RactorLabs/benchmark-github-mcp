@@ -1,0 +1,892 @@
+[
+  {
+    "owner": "anthropics",
+    "repo": "anthropic-sdk-python",
+    "discovered_at": "2025-12-20T17:14:47.009947",
+    "closed_issues": [
+      {
+        "number": 1105,
+        "title": "Adding extra_headers for the anthropic web-fetch tool causes the structured_output example to fail",
+        "author": "sujeet-yuni",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-19T08:57:26Z"
+      },
+      {
+        "number": 1099,
+        "title": "[Feature] FACET-based Deterministic Tool-Calling Contract System",
+        "author": "rokoss21",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-13T14:01:24Z"
+      },
+      {
+        "number": 1094,
+        "title": "500/400 server error with complex output_format",
+        "author": "agro1986",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-10T10:29:29Z"
+      },
+      {
+        "number": 1093,
+        "title": "Claude returns tool name with incorrect casing (e.g., `decision_f` \u2192 `decision_F`)",
+        "author": "erikgaas",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-15T14:44:02Z"
+      },
+      {
+        "number": 1083,
+        "title": "Claud documentation talks about output_config but it is not yet supported in a release",
+        "author": "simonw",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-24T21:03:54Z"
+      },
+      {
+        "number": 1071,
+        "title": "messages.create() takes a JSON schema dict but messages.stream() takes a Pydantic model",
+        "author": "simonw",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-03T13:34:25Z"
+      },
+      {
+        "number": 1063,
+        "title": "[BUG] MCP Tools Receive Empty Arguments When Using Permission Approval Flow",
+        "author": "gunpal5",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-15T16:16:49Z"
+      },
+      {
+        "number": 1062,
+        "title": "400 Error with Mixed Server/Client Tool Calls in Messages API",
+        "author": "mkdynamic",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-07T07:43:37Z"
+      },
+      {
+        "number": 1053,
+        "title": "0.71.0 breaks uv installation",
+        "author": "sethwalker1",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-17T13:26:42Z"
+      },
+      {
+        "number": 1051,
+        "title": "skills.create requires posix paths",
+        "author": "jaimerodriguez",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-18T15:28:56Z"
+      }
+    ],
+    "merged_prs": [
+      {
+        "number": 1090,
+        "title": "feat: allow raw JSON schema to be passed to `messages.stream()`",
+        "author": "karpetrosyan",
+        "state": "closed",
+        "merged_at": "2025-12-03T12:42:04Z"
+      },
+      {
+        "number": 1086,
+        "title": "feat(tool runner): add support for server-side tools",
+        "author": "karpetrosyan",
+        "state": "closed",
+        "merged_at": "2025-12-03T18:05:21Z"
+      },
+      {
+        "number": 1082,
+        "title": "release: 0.75.0",
+        "author": "stainless-app[bot]",
+        "state": "closed",
+        "merged_at": "2025-11-24T20:40:58Z"
+      },
+      {
+        "number": 1077,
+        "title": "release: 0.74.1",
+        "author": "stainless-app[bot]",
+        "state": "closed",
+        "merged_at": "2025-11-19T22:16:46Z"
+      },
+      {
+        "number": 1074,
+        "title": "release: 0.74.0",
+        "author": "stainless-app[bot]",
+        "state": "closed",
+        "merged_at": "2025-11-18T15:28:54Z"
+      },
+      {
+        "number": 1073,
+        "title": "chore(internal): remove unnecessary wrapper around external snapshots",
+        "author": "karpetrosyan",
+        "state": "closed",
+        "merged_at": "2025-11-18T08:33:41Z"
+      },
+      {
+        "number": 1069,
+        "title": "release: 0.73.0",
+        "author": "stainless-app[bot]",
+        "state": "closed",
+        "merged_at": "2025-11-14T18:47:12Z"
+      },
+      {
+        "number": 1059,
+        "title": "fix: use posix paths in file collection for cross-platform compatibility",
+        "author": "yashwantbezawada",
+        "state": "closed",
+        "merged_at": "2025-11-18T11:21:55Z"
+      },
+      {
+        "number": 1056,
+        "title": "release: 0.72.1",
+        "author": "stainless-app[bot]",
+        "state": "closed",
+        "merged_at": "2025-11-11T16:52:38Z"
+      },
+      {
+        "number": 1054,
+        "title": "release: 0.72.0",
+        "author": "stainless-app[bot]",
+        "state": "closed",
+        "merged_at": "2025-10-28T19:11:45Z"
+      }
+    ],
+    "stable_commits": [
+      {
+        "sha": "8f774a720d583ad96caed924e9a7019f0bcf67fc",
+        "short_sha": "8f774a7",
+        "message": "fix(compat): update signatures of `model_dump` and `model_dump_json` for Pydantic v1",
+        "author": "stainless-app[bot]",
+        "date": "2025-11-11T14:40:06Z"
+      },
+      {
+        "sha": "0a65721565e2624de634b2ffc1c39cbf2ff7b2f7",
+        "short_sha": "0a65721",
+        "message": "fix: compat with Python 3.14",
+        "author": "stainless-app[bot]",
+        "date": "2025-11-10T13:40:49Z"
+      },
+      {
+        "sha": "1283ba7f0a6dac5ee2cb8281dd8d21dff2110fe0",
+        "short_sha": "1283ba7",
+        "message": "chore(package): drop Python 3.8 support",
+        "author": "stainless-app[bot]",
+        "date": "2025-11-10T11:32:40Z"
+      },
+      {
+        "sha": "34ed5777f2caee9c6715febade4f59d0f9b9c955",
+        "short_sha": "34ed577",
+        "message": "chore(internal): grammar fix (it's -> its)",
+        "author": "stainless-app[bot]",
+        "date": "2025-11-03T16:11:14Z"
+      },
+      {
+        "sha": "affdf20d847efca8e1a7fae62ff3b2c051b61802",
+        "short_sha": "affdf20",
+        "message": "chore(internal/tests): avoid race condition with implicit client cleanup",
+        "author": "stainless-app[bot]",
+        "date": "2025-10-30T11:04:28Z"
+      }
+    ]
+  },
+  {
+    "owner": "anthropics",
+    "repo": "courses",
+    "discovered_at": "2025-12-20T17:14:49.755409",
+    "closed_issues": [
+      {
+        "number": 79,
+        "title": "Docs: Update `02_messages_format.ipynb` for clarity and accuracy",
+        "author": "hesreallyhim",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-03-25T19:03:48Z"
+      },
+      {
+        "number": 70,
+        "title": "API Fundamentals: 03_models.ipynb - calculating \"time per token\"",
+        "author": "michellepace",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-02-01T21:54:41Z"
+      },
+      {
+        "number": 57,
+        "title": "Query about user and assistant messages alternating ?",
+        "author": "saahityaedams",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2024-11-28T14:02:22Z"
+      },
+      {
+        "number": 5,
+        "title": "I just can't get multi turn tool use to work",
+        "author": "SamSaffron",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2024-07-28T21:35:02Z"
+      }
+    ],
+    "merged_prs": [
+      {
+        "number": 101,
+        "title": "Update 02_messages_format.ipynb",
+        "author": "padickinson",
+        "state": "closed",
+        "merged_at": "2025-10-09T18:02:54Z"
+      },
+      {
+        "number": 97,
+        "title": "Update 01_prompting_recap.ipynb - fixed broken link",
+        "author": "jennarbates",
+        "state": "closed",
+        "merged_at": "2025-10-09T18:04:20Z"
+      },
+      {
+        "number": 45,
+        "title": "update structured outputs notebook reference",
+        "author": "emmanuel-ferdman",
+        "state": "closed",
+        "merged_at": "2025-11-13T20:40:51Z"
+      },
+      {
+        "number": 37,
+        "title": "Add evals course",
+        "author": "Colt",
+        "state": "closed",
+        "merged_at": "2024-09-16T04:50:23Z"
+      },
+      {
+        "number": 36,
+        "title": "FIX: fix typo",
+        "author": "rainlee",
+        "state": "closed",
+        "merged_at": "2024-09-18T19:33:21Z"
+      },
+      {
+        "number": 35,
+        "title": "Update 05_Formatting_Output_and_Speaking_for_Claude.ipynb",
+        "author": "codeblech",
+        "state": "closed",
+        "merged_at": "2024-09-17T21:50:02Z"
+      },
+      {
+        "number": 31,
+        "title": "Use %pip install not !pip install",
+        "author": "simonw",
+        "state": "closed",
+        "merged_at": "2024-09-17T21:50:59Z"
+      },
+      {
+        "number": 25,
+        "title": "Update README.md",
+        "author": "maggie-vo",
+        "state": "closed",
+        "merged_at": "2024-08-27T22:42:02Z"
+      },
+      {
+        "number": 22,
+        "title": "Update README to include Vertex branch",
+        "author": "elie",
+        "state": "closed",
+        "merged_at": "2024-08-27T22:36:49Z"
+      },
+      {
+        "number": 21,
+        "title": "Update 01_getting_started.ipynb",
+        "author": "ethancane",
+        "state": "closed",
+        "merged_at": "2024-09-17T21:53:52Z"
+      }
+    ],
+    "stable_commits": [
+      {
+        "sha": "42691177ebd290da149e1b973a6051426cfd9435",
+        "short_sha": "4269117",
+        "message": "FIX: fix typo",
+        "author": "tommy",
+        "date": "2024-09-09T07:17:55Z"
+      },
+      {
+        "sha": "1fd6c2280a714bb448d3d53e08dafa6f1f8deb25",
+        "short_sha": "1fd6c22",
+        "message": "Merge pull request #21 from ethancane/patch-1",
+        "author": "Alex Albert",
+        "date": "2024-09-17T21:53:52Z"
+      },
+      {
+        "sha": "9f7acfa62752c9928738beaf071c836b8cda24f8",
+        "short_sha": "9f7acfa",
+        "message": "Merge pull request #20 from melvincarvalho/patch-1",
+        "author": "Alex Albert",
+        "date": "2024-09-17T21:52:13Z"
+      },
+      {
+        "sha": "4ae820ef99b6f016fdf6400e77c0238cec270b9d",
+        "short_sha": "4ae820e",
+        "message": "Merge pull request #31 from simonw/pip-install",
+        "author": "Alex Albert",
+        "date": "2024-09-17T21:50:59Z"
+      },
+      {
+        "sha": "bbc3b909f51340b998dad9b95ec075b7cda2732f",
+        "short_sha": "bbc3b90",
+        "message": "Merge pull request #35 from codeblech/patch-1",
+        "author": "Alex Albert",
+        "date": "2024-09-17T21:50:02Z"
+      }
+    ]
+  },
+  {
+    "owner": "modelcontextprotocol",
+    "repo": "servers",
+    "discovered_at": "2025-12-20T17:14:51.528258",
+    "closed_issues": [
+      {
+        "number": 3128,
+        "title": "Jira MCP: Return media collection ID from attach_file_to_issue for proper ADF embedding",
+        "author": "berniedurfee-amira",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-15T21:38:55Z"
+      },
+      {
+        "number": 3118,
+        "title": "HTTP 500 when running agentgateway in docker container",
+        "author": "vitush93",
+        "state": "closed",
+        "labels": [
+          "bug"
+        ],
+        "closed_at": "2025-12-19T16:04:51Z"
+      },
+      {
+        "number": 3110,
+        "title": "filesystem: directory_tree returns structured content array instead of string, breaking Claude Code",
+        "author": "dev-brewery",
+        "state": "closed",
+        "labels": [
+          "bug",
+          "server-filesystem"
+        ],
+        "closed_at": "2025-12-11T13:50:28Z"
+      },
+      {
+        "number": 3083,
+        "title": "Bug report: `keyValidator._parse is not a function` error when using @modelcontextprotocol/server-filesystem on macOS",
+        "author": "colliand",
+        "state": "closed",
+        "labels": [
+          "bug"
+        ],
+        "closed_at": "2025-12-06T00:22:01Z"
+      },
+      {
+        "number": 3080,
+        "title": "Refactor Everything Server to use modern APIs",
+        "author": "olaservo",
+        "state": "closed",
+        "labels": [
+          "enhancement",
+          "server-everything"
+        ],
+        "closed_at": "2025-12-19T17:39:56Z"
+      },
+      {
+        "number": 3061,
+        "title": "NPM token expired",
+        "author": "domdomegg",
+        "state": "closed",
+        "labels": [
+          "bug"
+        ],
+        "closed_at": "2025-11-25T19:04:39Z"
+      },
+      {
+        "number": 3057,
+        "title": "Auth server that handles raw third party credential",
+        "author": "AgentWings",
+        "state": "closed",
+        "labels": [
+          "enhancement"
+        ],
+        "closed_at": "2025-11-25T22:02:06Z"
+      }
+    ],
+    "merged_prs": [
+      {
+        "number": 3140,
+        "title": "fix: use --frozen instead of --locked in release workflow",
+        "author": "pcarleton",
+        "state": "closed",
+        "merged_at": "2025-12-18T16:25:50Z"
+      },
+      {
+        "number": 3139,
+        "title": "fix(git): import BadName directly to fix pyright errors",
+        "author": "pcarleton",
+        "state": "closed",
+        "merged_at": "2025-12-18T14:03:02Z"
+      },
+      {
+        "number": 3138,
+        "title": "fix: add contents write permission to update-packages job",
+        "author": "pcarleton",
+        "state": "closed",
+        "merged_at": "2025-12-18T14:17:16Z"
+      },
+      {
+        "number": 3124,
+        "title": "Update Trade Agent entry in README",
+        "author": "DeanMauro",
+        "state": "closed",
+        "merged_at": "2025-12-17T01:20:48Z"
+      },
+      {
+        "number": 3121,
+        "title": "New everything server",
+        "author": "cliffhall",
+        "state": "closed",
+        "merged_at": "2025-12-19T17:39:55Z"
+      },
+      {
+        "number": 3117,
+        "title": "Fix test_git_diff to use dynamic branch name",
+        "author": "joaommartins",
+        "state": "closed",
+        "merged_at": "2025-12-11T05:47:08Z"
+      },
+      {
+        "number": 3116,
+        "title": "Update Prisma link in README.md",
+        "author": "dunnkers",
+        "state": "closed",
+        "merged_at": "2025-12-11T14:01:04Z"
+      },
+      {
+        "number": 3114,
+        "title": "Fix svg location for Conductor entry in README",
+        "author": "AWOrpington",
+        "state": "closed",
+        "merged_at": "2025-12-11T13:59:32Z"
+      },
+      {
+        "number": 3113,
+        "title": "fix(filesystem): return string in structuredContent to match outputSchema",
+        "author": "olaservo",
+        "state": "closed",
+        "merged_at": "2025-12-11T13:50:27Z"
+      },
+      {
+        "number": 3108,
+        "title": "Remove .vscode settings and add them to .gitignore",
+        "author": "a-akimov",
+        "state": "closed",
+        "merged_at": "2025-12-06T15:46:59Z"
+      }
+    ],
+    "stable_commits": [
+      {
+        "sha": "70feb6f2b0062b586ff4e18fbd0ffb97bf24705f",
+        "short_sha": "70feb6f",
+        "message": "Remove `includeContext: \"thisServer\"` from CreateMessageRequest in trigger-sampling-request.ts",
+        "author": "cliffhall",
+        "date": "2025-12-15T19:40:11Z"
+      },
+      {
+        "sha": "e0f1c42159a3923fddae48937480efa86cd06eb0",
+        "short_sha": "e0f1c42",
+        "message": "Add listChanged capability for tools, prompts, and resources in servers/index.ts",
+        "author": "cliffhall",
+        "date": "2025-12-15T19:39:20Z"
+      },
+      {
+        "sha": "9a437181d9e5406d9c16b2f8ac74d5d5e93dfd72",
+        "short_sha": "9a43718",
+        "message": "Update Trade Agent to Trade It in README",
+        "author": "Dean Mauro",
+        "date": "2025-12-15T03:31:17Z"
+      },
+      {
+        "sha": "cdbcdc551ad6a0f50ca2e78dae8f267ca35d3523",
+        "short_sha": "cdbcdc5",
+        "message": "Cache roots in get-roots-list.ts if list was not already present and had to be requested.",
+        "author": "cliffhall",
+        "date": "2025-12-13T21:25:28Z"
+      },
+      {
+        "sha": "20527e417509a7998e81b0762eaad21177587153",
+        "short_sha": "20527e4",
+        "message": "Updated doc in all tools",
+        "author": "cliffhall",
+        "date": "2025-12-13T20:55:07Z"
+      }
+    ]
+  },
+  {
+    "owner": "anthropics",
+    "repo": "anthropic-cookbook",
+    "discovered_at": "2025-12-20T17:14:55.286040",
+    "closed_issues": [
+      {
+        "number": 322,
+        "title": "add opus-4-5 to claude skill",
+        "author": "PedramNavid",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-01T23:09:00Z"
+      },
+      {
+        "number": 321,
+        "title": "[QUESTION] How does Tool Search Tool preserve prompt caching - implementation details?",
+        "author": "Shouly",
+        "state": "closed",
+        "labels": [
+          "question"
+        ],
+        "closed_at": "2025-12-01T18:34:57Z"
+      },
+      {
+        "number": 318,
+        "title": "[BUG] Pre-commit hook creates isolated environment instead of using uv",
+        "author": "HamidOna",
+        "state": "closed",
+        "labels": [
+          "bug"
+        ],
+        "closed_at": "2025-12-02T23:44:21Z"
+      },
+      {
+        "number": 317,
+        "title": "[BUG] Windows UTF-8 encoding failures in validate_notebooks.py",
+        "author": "HamidOna",
+        "state": "closed",
+        "labels": [
+          "bug"
+        ],
+        "closed_at": "2025-12-02T23:44:31Z"
+      },
+      {
+        "number": 316,
+        "title": "[BUG] requirements.txt has outdated dependencies",
+        "author": "HamidOna",
+        "state": "closed",
+        "labels": [
+          "bug"
+        ],
+        "closed_at": "2025-12-02T23:43:45Z"
+      },
+      {
+        "number": 313,
+        "title": "[Discussion] Claude Agent SDK Tutorial Enhancements - PR #312 Breakdown",
+        "author": "costiash",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-04T20:05:21Z"
+      },
+      {
+        "number": 310,
+        "title": "Claude doesn't need 50,000 tokens of human-readable prose to remember tool usage, A compressed index + on-demand schema retrieval is sufficient",
+        "author": "SaptaDey",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-28T06:46:14Z"
+      },
+      {
+        "number": 303,
+        "title": "Community Resource: Claude Agentic Patterns - Visual Pattern Guide",
+        "author": "ThibautMelen",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-26T20:46:18Z"
+      },
+      {
+        "number": 293,
+        "title": "enable multiple categories/tags per cookbook",
+        "author": "PedramNavid",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-18T21:11:27Z"
+      },
+      {
+        "number": 292,
+        "title": "Create build scripts that pull from cookbooks repo and into the static site generation pipeline",
+        "author": "PedramNavid",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-18T00:05:27Z"
+      }
+    ],
+    "merged_prs": [
+      {
+        "number": 331,
+        "title": "docs: fix typos in README and CONTRIBUTING",
+        "author": "byigitt",
+        "state": "closed",
+        "merged_at": "2025-12-18T18:31:43Z"
+      },
+      {
+        "number": 330,
+        "title": "Upgrade GitHub Actions for Node 24 compatibility",
+        "author": "salmanmkc",
+        "state": "closed",
+        "merged_at": "2025-12-16T17:51:22Z"
+      },
+      {
+        "number": 327,
+        "title": "chore: remove numbering prefixes from agent tutorial titles",
+        "author": "PedramNavid",
+        "state": "closed",
+        "merged_at": "2025-12-17T00:03:03Z"
+      },
+      {
+        "number": 326,
+        "title": "refactor: workflow performance improvements",
+        "author": "benmap-anthropic",
+        "state": "closed",
+        "merged_at": "2025-12-12T18:36:10Z"
+      },
+      {
+        "number": 325,
+        "title": "add zh to memory cookbook",
+        "author": "PedramNavid",
+        "state": "closed",
+        "merged_at": "2025-12-12T19:40:05Z"
+      },
+      {
+        "number": 323,
+        "title": "fix: update valid models list to include claude-opus-4-5",
+        "author": "PedramNavid",
+        "state": "closed",
+        "merged_at": "2025-12-01T23:08:59Z"
+      },
+      {
+        "number": 319,
+        "title": "fix: resolve dependency mismatch and Windows encoding issues",
+        "author": "HamidOna",
+        "state": "closed",
+        "merged_at": "2025-12-02T23:43:44Z"
+      },
+      {
+        "number": 312,
+        "title": "feat(claude-agent-sdk): enhance tutorials with improved notebooks, agents, and documentation",
+        "author": "costiash",
+        "state": "closed",
+        "merged_at": "2025-12-04T19:48:48Z"
+      },
+      {
+        "number": 308,
+        "title": "Add /add-registry slash command and new cookbook entries",
+        "author": "PedramNavid",
+        "state": "closed",
+        "merged_at": "2025-11-27T02:52:04Z"
+      },
+      {
+        "number": 307,
+        "title": "feat: add GitHub issue templates and /review-issue command",
+        "author": "PedramNavid",
+        "state": "closed",
+        "merged_at": "2025-11-27T02:52:37Z"
+      }
+    ],
+    "stable_commits": [
+      {
+        "sha": "b058122e6fb2c0ca61e50725a170f2d5ccd5108a",
+        "short_sha": "b058122",
+        "message": "Merge branch 'henry/10-16-tool-search-tool-cookbook' into zh/adds-all-cookbooks",
+        "author": "Alex Notov",
+        "date": "2025-11-24T18:44:09Z"
+      },
+      {
+        "sha": "4f95b05595a11c2c62c9c39327b264c5d95e3eac",
+        "short_sha": "4f95b05",
+        "message": "Merge branch 'pdrm/ptc' into zh/adds-all-cookbooks",
+        "author": "Alex Notov",
+        "date": "2025-11-24T18:43:20Z"
+      },
+      {
+        "sha": "156458a1aade62faca58537171ba18b292cafc3d",
+        "short_sha": "156458a",
+        "message": "Merge branch 'public'",
+        "author": "Alex Notov",
+        "date": "2025-11-24T18:41:27Z"
+      },
+      {
+        "sha": "2391d3ef99ec35ff33cc07af7a89cbb362916dc5",
+        "short_sha": "2391d3e",
+        "message": "Updates requirements to prevent dependency errors",
+        "author": "Alex Notov",
+        "date": "2025-11-24T18:18:16Z"
+      },
+      {
+        "sha": "df2dbc7e57df193f38a050f444b9f5288bad6a6d",
+        "short_sha": "df2dbc7",
+        "message": "Simplify crop tool notebook",
+        "author": "Cal Rueb",
+        "date": "2025-11-24T06:24:49Z"
+      }
+    ]
+  },
+  {
+    "owner": "langchain-ai",
+    "repo": "langgraphjs",
+    "discovered_at": "2025-12-20T17:14:58.783509",
+    "closed_issues": [
+      {
+        "number": 1795,
+        "title": "Use zod schema defaults when extracting channels",
+        "author": "hntrl",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-12-18T01:22:38Z"
+      },
+      {
+        "number": 1786,
+        "title": "uv file copy issue:  EXDEV: cross-device link not permitted. Trying to launch python server from @langchain/langgraph-cli",
+        "author": "christymanthara",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-11-21T12:33:20Z"
+      },
+      {
+        "number": 1753,
+        "title": "Error loading \"langsmith\" package with the simplest langchain 1.0.1 scaffold",
+        "author": "ddewaele",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-10-23T15:45:00Z"
+      },
+      {
+        "number": 1737,
+        "title": "type UseStream cannot be imported from \"@langchain/langgraph-sdk/react\" anymore at v1",
+        "author": "rinarakaki",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-10-18T03:50:41Z"
+      },
+      {
+        "number": 1712,
+        "title": "Anthropic Sonnet 4.5 fails in LangGraph: top_p set to -1 by default",
+        "author": "pavlo-tkhir",
+        "state": "closed",
+        "labels": [],
+        "closed_at": "2025-09-29T22:04:20Z"
+      }
+    ],
+    "merged_prs": [
+      {
+        "number": 1830,
+        "title": "chore: add trusted publishing",
+        "author": "dqbd",
+        "state": "closed",
+        "merged_at": "2025-12-20T01:52:34Z"
+      },
+      {
+        "number": 1828,
+        "title": "Version Packages",
+        "author": "github-actions[bot]",
+        "state": "closed",
+        "merged_at": "2025-12-17T21:35:09Z"
+      },
+      {
+        "number": 1827,
+        "title": "fix(langgraph): add resumable stream support to remote graph",
+        "author": "jdrogers940",
+        "state": "closed",
+        "merged_at": "2025-12-17T21:20:14Z"
+      },
+      {
+        "number": 1825,
+        "title": "fix(langgraph): respect meta defaults in `LastValue`",
+        "author": "hntrl",
+        "state": "closed",
+        "merged_at": "2025-12-17T15:09:27Z"
+      },
+      {
+        "number": 1824,
+        "title": "Version Packages",
+        "author": "github-actions[bot]",
+        "state": "closed",
+        "merged_at": "2025-12-17T19:03:45Z"
+      },
+      {
+        "number": 1823,
+        "title": "Version Packages",
+        "author": "github-actions[bot]",
+        "state": "closed",
+        "merged_at": "2025-12-16T17:59:41Z"
+      },
+      {
+        "number": 1822,
+        "title": "chore(langgraph): undeprecate `toolsCondition` and add better jsdocs",
+        "author": "hntrl",
+        "state": "closed",
+        "merged_at": "2025-12-16T17:59:59Z"
+      },
+      {
+        "number": 1818,
+        "title": "feat(sdk): allow enqueuing runs",
+        "author": "dqbd",
+        "state": "closed",
+        "merged_at": "2025-12-15T13:46:05Z"
+      },
+      {
+        "number": 1817,
+        "title": "fix(sdk): add support for retries on issues during streaming",
+        "author": "jdrogers940",
+        "state": "closed",
+        "merged_at": "2025-12-16T17:27:17Z"
+      },
+      {
+        "number": 1816,
+        "title": "docs: fix broken link to API reference in custom_routes.md",
+        "author": "PrinceThummar011",
+        "state": "closed",
+        "merged_at": "2025-12-20T02:08:14Z"
+      }
+    ],
+    "stable_commits": [
+      {
+        "sha": "e19e76c0539f3e49f2794ed4b3543151c71933c9",
+        "short_sha": "e19e76c",
+        "message": "feat(sdk): rename `experimental_thread` to `thread` (#1806)",
+        "author": "David Duong",
+        "date": "2025-12-03T13:44:14Z"
+      },
+      {
+        "sha": "b78a73835f134d770c6482ba13f01a1d75b4b725",
+        "short_sha": "b78a738",
+        "message": "feat: AssistantSearchResponse (#1804)",
+        "author": "William FH",
+        "date": "2025-12-02T18:24:07Z"
+      },
+      {
+        "sha": "fa6c009f5fd52e816d1cab85915e8d995d7801ce",
+        "short_sha": "fa6c009",
+        "message": "fix(sdk): resolve React \"Maximum update depth exceeded\" warning by batching updates in a macrotask (#1802)",
+        "author": "David Duong",
+        "date": "2025-12-02T15:58:24Z"
+      },
+      {
+        "sha": "3e81549d0b9d9eaddd123d7cb16022ebfb906342",
+        "short_sha": "3e81549",
+        "message": "Version Packages (#1801)",
+        "author": "github-actions[bot]",
+        "date": "2025-12-02T01:50:39Z"
+      },
+      {
+        "sha": "c71b92b58440b7d8f5227821b00ec9bc8c3a4b93",
+        "short_sha": "c71b92b",
+        "message": "fixed EXDEV: cross-device link not permitted (#1787)",
+        "author": "CHRISTY JO MANTHARA",
+        "date": "2025-12-02T01:16:08Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "task_id": "GH-MEDIUM-007",
+  "task_name": "Get closed issue with bug label (MCP servers)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of issue #3118 in the repository modelcontextprotocol/servers?",
+        "final_response": "The MCP results do not contain any information about issue #3118, so the title cannot be determined from the provided data.",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "search_issues",
+              "arguments": {
+                "method": "get",
+                "owner": "modelcontextprotocol",
+                "repo": "servers",
+                "issue_number": 3118,
+                "query": "issue:3118 repo:modelcontextprotocol/servers"
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the title of a closed issue that has a bug label.",
+          "extract": "title"
+        },
+        "retry_count": 1,
+        "metrics": {
+          "input_tokens": 647,
+          "output_tokens": 142,
+          "total_tokens": 6024,
+          "cost": 0.00323,
+          "latency_seconds": 40.00761818885803,
+          "dirt_kb": 19.57,
+          "tool_count": 22,
+          "llm_calls": 4,
+          "tool_calls": 22,
+          "retry_count": 1,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4756,
+              "output_tokens": 479,
+              "total_tokens": 5235,
+              "cost_usd": 0.001001,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 254,
+              "output_tokens": 84,
+              "total_tokens": 338,
+              "cost_usd": 0.001157,
+              "request_bytes": 994,
+              "response_bytes": 258,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 271,
+              "output_tokens": 24,
+              "total_tokens": 295,
+              "cost_usd": 0.000579,
+              "request_bytes": 1054,
+              "response_bytes": 57,
+              "model_name": "gpt-5.1",
+              "operation": "parameter_inference"
+            },
+            {
+              "input_tokens": 122,
+              "output_tokens": 34,
+              "total_tokens": 156,
+              "cost_usd": 0.000492,
+              "request_bytes": 493,
+              "response_bytes": 123,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 2.91,
+            "tool_kb": 12.29,
+            "langsmith_kb": 4.36,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "b3403157-6030-46dc-b054-48edbc9bf78d",
+          "sandbox_id": "df6013cd-b93d-4d3b-9525-0d35a480151c",
+          "status": "completed",
+          "created_at": "2025-12-31T16:15:52+00:00",
+          "updated_at": "2025-12-31T16:15:54+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 6024,
+    "total_cost": 0.00323,
+    "total_latency_seconds": 40.00761818885803
+  },
+  "total_metrics": {
+    "total_tokens": 6024,
+    "total_cost": 0.00323,
+    "total_latency_seconds": 40.107342,
+    "execution_tokens": 6024,
+    "execution_cost": 0.00323
+  },
+  "completion": true,
+  "success": false,
+  "accuracy_score": 0.0,
+  "validation": {
+    "expected_answer": "HTTP 500 when running agentgateway in docker container",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "The MCP results do not contain any information about issue #3118, so the title cannot be determined from the provided data.",
+    "match_type": "exact",
+    "success": false
+  },
+  "timestamp": "2025-12-31T11:15:22.266765"
+}

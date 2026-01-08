@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-002",
+  "task_name": "Get commit author by SHA (SDK)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who authored commit 0a65721 in anthropics/anthropic-sdk-python?",
+        "final_response": "stainless-app[bot]",
+        "metrics": {
+          "input_tokens": 9918,
+          "output_tokens": 166,
+          "total_tokens": 10084,
+          "cost": 0.014058000000000001,
+          "latency_seconds": 3.630857229232788,
+          "dirt_kb": 119.9052734375,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6061,
+              "output_tokens": 44,
+              "total_tokens": 6105,
+              "cost_usd": 0.008016,
+              "request_bytes": 26430,
+              "response_bytes": 121,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1955,
+              "output_tokens": 107,
+              "total_tokens": 2062,
+              "cost_usd": 0.003514,
+              "request_bytes": 6235,
+              "response_bytes": 413,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1902,
+              "output_tokens": 15,
+              "total_tokens": 1917,
+              "cost_usd": 0.002528,
+              "request_bytes": 6144,
+              "response_bytes": 18,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 38.44,
+            "tool_kb": 23.8,
+            "langsmith_kb": 57.66
+          }
+        }
+      }
+    ],
+    "total_tokens": 10084,
+    "total_cost": 0.014058000000000001,
+    "total_latency_seconds": 3.630857229232788
+  },
+  "total_metrics": {
+    "total_tokens": 10084,
+    "total_cost": 0.014058000000000001,
+    "total_latency_seconds": 8.166999,
+    "execution_tokens": 10084,
+    "execution_cost": 0.014058000000000001
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "stainless-app[bot]",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "stainless-app[bot]",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:22:20.371676"
+}

@@ -1,0 +1,122 @@
+{
+  "task_id": "GH-SIMPLE-008",
+  "task_name": "Get closed issue author (cookbook)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created issue #322 in the repository anthropics/anthropic-cookbook?",
+        "final_response": "PedramNavid",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "issue_read",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "anthropic-cookbook",
+                "issue_number": 322
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the username of who created a closed issue.",
+          "extract": "user.login"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 360,
+          "output_tokens": 100,
+          "total_tokens": 11054,
+          "cost": 0.003518,
+          "latency_seconds": 29.56274914741516,
+          "dirt_kb": 14.08,
+          "tool_count": 16,
+          "llm_calls": 3,
+          "tool_calls": 16,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 9529,
+              "output_tokens": 1065,
+              "total_tokens": 10594,
+              "cost_usd": 0.002068,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 252,
+              "output_tokens": 87,
+              "total_tokens": 339,
+              "cost_usd": 0.001185,
+              "request_bytes": 982,
+              "response_bytes": 260,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 108,
+              "output_tokens": 13,
+              "total_tokens": 121,
+              "cost_usd": 0.000265,
+              "request_bytes": 438,
+              "response_bytes": 11,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.65,
+            "tool_kb": 9.96,
+            "langsmith_kb": 2.48,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "d958c1f7-e6f7-4516-9a49-a57b0f2d9332",
+          "sandbox_id": "1016b679-4e3b-4352-97bb-3102f60f07ef",
+          "status": "completed",
+          "created_at": "2025-12-31T15:47:05+00:00",
+          "updated_at": "2025-12-31T15:47:09+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 11054,
+    "total_cost": 0.003518,
+    "total_latency_seconds": 29.56274914741516
+  },
+  "total_metrics": {
+    "total_tokens": 11054,
+    "total_cost": 0.003518,
+    "total_latency_seconds": 29.658269,
+    "execution_tokens": 11054,
+    "execution_cost": 0.003518
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "PedramNavid",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "PedramNavid",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:46:46.435017"
+}

@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-004",
+  "task_name": "Get commit author by SHA (MCP servers)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who authored commit 70feb6f in modelcontextprotocol/servers?",
+        "final_response": "cliffhall",
+        "metrics": {
+          "input_tokens": 9527,
+          "output_tokens": 135,
+          "total_tokens": 9662,
+          "cost": 0.013259,
+          "latency_seconds": 4.2329487800598145,
+          "dirt_kb": 117.724609375,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6059,
+              "output_tokens": 41,
+              "total_tokens": 6100,
+              "cost_usd": 0.007984,
+              "request_bytes": 26427,
+              "response_bytes": 118,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1759,
+              "output_tokens": 82,
+              "total_tokens": 1841,
+              "cost_usd": 0.003019,
+              "request_bytes": 5908,
+              "response_bytes": 316,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 1709,
+              "output_tokens": 12,
+              "total_tokens": 1721,
+              "cost_usd": 0.002256,
+              "request_bytes": 5820,
+              "response_bytes": 9,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 37.69,
+            "tool_kb": 23.490000000000002,
+            "langsmith_kb": 56.54
+          }
+        }
+      }
+    ],
+    "total_tokens": 9662,
+    "total_cost": 0.013259,
+    "total_latency_seconds": 4.2329487800598145
+  },
+  "total_metrics": {
+    "total_tokens": 9662,
+    "total_cost": 0.013259,
+    "total_latency_seconds": 9.286672,
+    "execution_tokens": 9662,
+    "execution_cost": 0.013259
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "cliffhall",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "cliffhall",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:23:23.519226"
+}

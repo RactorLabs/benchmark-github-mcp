@@ -1,0 +1,127 @@
+{
+  "task_id": "GH-SIMPLE-002",
+  "task_name": "Get closed issue author (SDK)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created issue #1099 in the repository anthropics/anthropic-sdk-python?",
+        "final_response": "rokoss21",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "issue_read",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "anthropic-sdk-python",
+                "issue_number": 1099
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the username of the person who created a closed issue.",
+          "extract": "user.login"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 359,
+          "output_tokens": 99,
+          "total_tokens": 10711,
+          "cost": 0.003302,
+          "latency_seconds": 28.909757137298584,
+          "dirt_kb": 14.21,
+          "tool_count": 18,
+          "llm_calls": 3,
+          "tool_calls": 18,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 9529,
+              "output_tokens": 724,
+              "total_tokens": 10253,
+              "cost_usd": 0.001864,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 252,
+              "output_tokens": 87,
+              "total_tokens": 339,
+              "cost_usd": 0.001185,
+              "request_bytes": 985,
+              "response_bytes": 263,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 107,
+              "output_tokens": 12,
+              "total_tokens": 119,
+              "cost_usd": 0.000254,
+              "request_bytes": 438,
+              "response_bytes": 8,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.65,
+            "tool_kb": 10.08,
+            "langsmith_kb": 2.48,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "11a5d6c5-abd7-451a-a085-477e766fd5cd",
+          "sandbox_id": "04466387-88fb-4aa0-9c5d-cf8ef5deec03",
+          "status": "completed",
+          "created_at": "2025-12-31T15:31:28+00:00",
+          "updated_at": "2025-12-31T15:31:31+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 10711,
+    "total_cost": 0.003302,
+    "total_latency_seconds": 28.909757137298584
+  },
+  "total_metrics": {
+    "total_tokens": 43745,
+    "total_cost": 0.014957999999999999,
+    "total_latency_seconds": 145.867099,
+    "execution_tokens": 43745,
+    "execution_cost": 0.014957999999999999,
+    "avg_tokens_per_iteration": 8749,
+    "avg_cost_per_iteration": 0.0029915999999999996,
+    "avg_latency_per_iteration": 29.173419799999998
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "rokoss21",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "rokoss21",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:31:09.397795",
+  "iterations": 5,
+  "success_rate_across_iterations": 1.0
+}

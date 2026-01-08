@@ -1,0 +1,133 @@
+{
+  "task_id": "GH-SIMPLE-009",
+  "task_name": "Get merged PR title (langgraphjs)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of pull request #1830 in the repository langchain-ai/langgraphjs?",
+        "final_response": "The required data is missing from the MCP results, so I cannot determine the title of pull request #1830 in langchain-ai/langgraphjs.",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "search_pull_requests",
+              "arguments": {
+                "method": "get",
+                "owner": "langchain-ai",
+                "repo": "langgraphjs",
+                "pull_number": 1830,
+                "query": "repo:langchain-ai/langgraphjs type:pr 1830"
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the title of a merged pull request.",
+          "extract": "items[0].title"
+        },
+        "retry_count": 1,
+        "metrics": {
+          "input_tokens": 639,
+          "output_tokens": 157,
+          "total_tokens": 6316,
+          "cost": 0.003566,
+          "latency_seconds": 41.40181493759155,
+          "dirt_kb": 19.48,
+          "tool_count": 22,
+          "llm_calls": 4,
+          "tool_calls": 22,
+          "retry_count": 1,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4699,
+              "output_tokens": 821,
+              "total_tokens": 5520,
+              "cost_usd": 0.001197,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 256,
+              "output_tokens": 90,
+              "total_tokens": 346,
+              "cost_usd": 0.00122,
+              "request_bytes": 1004,
+              "response_bytes": 269,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 275,
+              "output_tokens": 28,
+              "total_tokens": 303,
+              "cost_usd": 0.000624,
+              "request_bytes": 1059,
+              "response_bytes": 55,
+              "model_name": "gpt-5.1",
+              "operation": "parameter_inference"
+            },
+            {
+              "input_tokens": 108,
+              "output_tokens": 39,
+              "total_tokens": 147,
+              "cost_usd": 0.000525,
+              "request_bytes": 438,
+              "response_bytes": 133,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 2.89,
+            "tool_kb": 12.260000000000002,
+            "langsmith_kb": 4.33,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "5002754d-8682-447c-b384-2d761d6e020c",
+          "sandbox_id": "a4dc3e84-0e00-416c-89c0-24252a3025b3",
+          "status": "completed",
+          "created_at": "2025-12-31T15:50:13+00:00",
+          "updated_at": "2025-12-31T15:50:16+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 6316,
+    "total_cost": 0.003566,
+    "total_latency_seconds": 41.40181493759155
+  },
+  "total_metrics": {
+    "total_tokens": 6316,
+    "total_cost": 0.003566,
+    "total_latency_seconds": 41.521375,
+    "execution_tokens": 6316,
+    "execution_cost": 0.003566
+  },
+  "completion": true,
+  "success": false,
+  "accuracy_score": 0.0,
+  "validation": {
+    "expected_answer": "chore: add trusted publishing",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "missing from the MCP results, so I cannot determine the title of pull request #1830 in langchain-ai/langgraphjs",
+    "match_type": "exact",
+    "success": false
+  },
+  "timestamp": "2025-12-31T10:49:42.655996"
+}

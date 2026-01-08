@@ -1,0 +1,133 @@
+{
+  "task_id": "GH-MEDIUM-002",
+  "task_name": "Get commit author by SHA (SDK)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who authored commit 0a65721 in anthropics/anthropic-sdk-python?",
+        "final_response": "stainless-app[bot]",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "get_commit",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "anthropic-sdk-python",
+                "commit_sha": "0a65721",
+                "sha": "0a65721"
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the author name for a specific commit SHA.",
+          "extract": "commit.author.name"
+        },
+        "retry_count": 1,
+        "metrics": {
+          "input_tokens": 635,
+          "output_tokens": 89,
+          "total_tokens": 5639,
+          "cost": 0.00252,
+          "latency_seconds": 44.286890268325806,
+          "dirt_kb": 18.76,
+          "tool_count": 22,
+          "llm_calls": 4,
+          "tool_calls": 22,
+          "retry_count": 1,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4696,
+              "output_tokens": 219,
+              "total_tokens": 4915,
+              "cost_usd": 0.000836,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 252,
+              "output_tokens": 56,
+              "total_tokens": 308,
+              "cost_usd": 0.000875,
+              "request_bytes": 974,
+              "response_bytes": 185,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 274,
+              "output_tokens": 18,
+              "total_tokens": 292,
+              "cost_usd": 0.000522,
+              "request_bytes": 1036,
+              "response_bytes": 20,
+              "model_name": "gpt-5.1",
+              "operation": "parameter_inference"
+            },
+            {
+              "input_tokens": 109,
+              "output_tokens": 15,
+              "total_tokens": 124,
+              "cost_usd": 0.000286,
+              "request_bytes": 437,
+              "response_bytes": 18,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 2.6100000000000003,
+            "tool_kb": 12.239999999999998,
+            "langsmith_kb": 3.91,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "4b4b4940-337b-4c73-8b67-d4f489099f77",
+          "sandbox_id": "34efd092-9641-4cce-832a-8db36bdf9236",
+          "status": "completed",
+          "created_at": "2025-12-31T16:00:56+00:00",
+          "updated_at": "2025-12-31T16:00:57+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 5639,
+    "total_cost": 0.00252,
+    "total_latency_seconds": 44.286890268325806
+  },
+  "total_metrics": {
+    "total_tokens": 5639,
+    "total_cost": 0.00252,
+    "total_latency_seconds": 44.449214,
+    "execution_tokens": 5639,
+    "execution_cost": 0.00252
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "stainless-app[bot]",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "stainless-app[bot]",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T11:00:21.875033"
+}

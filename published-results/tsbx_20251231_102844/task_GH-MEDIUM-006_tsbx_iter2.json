@@ -1,0 +1,133 @@
+{
+  "task_id": "GH-MEDIUM-006",
+  "task_name": "Get commit message by SHA (cookbook)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the commit message for commit b058122 in anthropics/anthropic-cookbook?",
+        "final_response": "b058122",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "get_commit",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "anthropic-cookbook",
+                "commit_sha": "b058122",
+                "sha": "b058122"
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the commit message for a specific commit SHA.",
+          "extract": "commit.message"
+        },
+        "retry_count": 1,
+        "metrics": {
+          "input_tokens": 663,
+          "output_tokens": 165,
+          "total_tokens": 10958,
+          "cost": 0.004271,
+          "latency_seconds": 39.705650091171265,
+          "dirt_kb": 19.57,
+          "tool_count": 22,
+          "llm_calls": 4,
+          "tool_calls": 22,
+          "retry_count": 1,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 9523,
+              "output_tokens": 607,
+              "total_tokens": 10130,
+              "cost_usd": 0.001793,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 255,
+              "output_tokens": 89,
+              "total_tokens": 344,
+              "cost_usd": 0.001209,
+              "request_bytes": 990,
+              "response_bytes": 268,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 277,
+              "output_tokens": 17,
+              "total_tokens": 294,
+              "cost_usd": 0.000516,
+              "request_bytes": 1050,
+              "response_bytes": 20,
+              "model_name": "gpt-5.1",
+              "operation": "parameter_inference"
+            },
+            {
+              "input_tokens": 131,
+              "output_tokens": 59,
+              "total_tokens": 190,
+              "cost_usd": 0.000754,
+              "request_bytes": 514,
+              "response_bytes": 161,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 2.93,
+            "tool_kb": 12.23,
+            "langsmith_kb": 4.4,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "4ade5289-bfca-4b39-9e9a-f0474f5976da",
+          "sandbox_id": "990cf9ce-04c6-4bbe-94f8-6f89271b9f21",
+          "status": "completed",
+          "created_at": "2025-12-31T16:11:50+00:00",
+          "updated_at": "2025-12-31T16:11:52+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 10958,
+    "total_cost": 0.004271,
+    "total_latency_seconds": 39.705650091171265
+  },
+  "total_metrics": {
+    "total_tokens": 10958,
+    "total_cost": 0.004271,
+    "total_latency_seconds": 39.801686,
+    "execution_tokens": 10958,
+    "execution_cost": 0.004271
+  },
+  "completion": true,
+  "success": false,
+  "accuracy_score": 0.0,
+  "validation": {
+    "expected_answer": "Merge branch 'henry/10-16-tool-search-tool-cookbook' into zh/adds-all-cookbooks",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "b058122",
+    "match_type": "exact",
+    "success": false
+  },
+  "timestamp": "2025-12-31T11:11:20.203347"
+}

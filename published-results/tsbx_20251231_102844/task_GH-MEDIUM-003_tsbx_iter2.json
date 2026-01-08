@@ -1,0 +1,133 @@
+{
+  "task_id": "GH-MEDIUM-003",
+  "task_name": "Get commit message by SHA (courses)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the commit message for commit 4269117 in anthropics/courses?",
+        "final_response": "FIX: fix typo",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "get_commit",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "courses",
+                "ref": "4269117",
+                "sha": "4269117"
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the commit message for a specific commit SHA.",
+          "extract": "commit.message"
+        },
+        "retry_count": 1,
+        "metrics": {
+          "input_tokens": 629,
+          "output_tokens": 114,
+          "total_tokens": 10876,
+          "cost": 0.003709,
+          "latency_seconds": 42.86227512359619,
+          "dirt_kb": 18.81,
+          "tool_count": 22,
+          "llm_calls": 4,
+          "tool_calls": 22,
+          "retry_count": 1,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 9550,
+              "output_tokens": 583,
+              "total_tokens": 10133,
+              "cost_usd": 0.001782,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 252,
+              "output_tokens": 84,
+              "total_tokens": 336,
+              "cost_usd": 0.001155,
+              "request_bytes": 979,
+              "response_bytes": 250,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 269,
+              "output_tokens": 17,
+              "total_tokens": 286,
+              "cost_usd": 0.000506,
+              "request_bytes": 1021,
+              "response_bytes": 20,
+              "model_name": "gpt-5.1",
+              "operation": "parameter_inference"
+            },
+            {
+              "input_tokens": 108,
+              "output_tokens": 13,
+              "total_tokens": 121,
+              "cost_usd": 0.000265,
+              "request_bytes": 437,
+              "response_bytes": 13,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 2.66,
+            "tool_kb": 12.16,
+            "langsmith_kb": 3.98,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "3116a279-4a3d-44cd-94b7-f32d1cbe30f7",
+          "sandbox_id": "0485cd70-7996-439f-8d6c-b214b3bc3ee0",
+          "status": "completed",
+          "created_at": "2025-12-31T16:02:21+00:00",
+          "updated_at": "2025-12-31T16:02:24+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 10876,
+    "total_cost": 0.003709,
+    "total_latency_seconds": 42.86227512359619
+  },
+  "total_metrics": {
+    "total_tokens": 10876,
+    "total_cost": 0.003709,
+    "total_latency_seconds": 43.003611,
+    "execution_tokens": 10876,
+    "execution_cost": 0.003709
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "FIX: fix typo",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "FIX: fix typo",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T11:01:49.346156"
+}

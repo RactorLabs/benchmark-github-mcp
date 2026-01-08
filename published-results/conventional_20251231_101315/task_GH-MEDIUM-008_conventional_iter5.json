@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-MEDIUM-008",
+  "task_name": "Get commit author by SHA (langgraphjs)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who authored commit e19e76c in langchain-ai/langgraphjs?",
+        "final_response": "David Duong",
+        "metrics": {
+          "input_tokens": 10887,
+          "output_tokens": 160,
+          "total_tokens": 11047,
+          "cost": 0.015209,
+          "latency_seconds": 4.729560136795044,
+          "dirt_kb": 123.541015625,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6060,
+              "output_tokens": 72,
+              "total_tokens": 6132,
+              "cost_usd": 0.008295,
+              "request_bytes": 26423,
+              "response_bytes": 165,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2443,
+              "output_tokens": 76,
+              "total_tokens": 2519,
+              "cost_usd": 0.003814,
+              "request_bytes": 6892,
+              "response_bytes": 299,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2384,
+              "output_tokens": 12,
+              "total_tokens": 2396,
+              "cost_usd": 0.0031,
+              "request_bytes": 6797,
+              "response_bytes": 11,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 39.63,
+            "tool_kb": 24.45,
+            "langsmith_kb": 59.45
+          }
+        }
+      }
+    ],
+    "total_tokens": 11047,
+    "total_cost": 0.015209,
+    "total_latency_seconds": 4.729560136795044
+  },
+  "total_metrics": {
+    "total_tokens": 11047,
+    "total_cost": 0.015209,
+    "total_latency_seconds": 9.264889,
+    "execution_tokens": 11047,
+    "execution_cost": 0.015209
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "David Duong",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "David Duong",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:27:05.981491"
+}

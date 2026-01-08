@@ -1,0 +1,133 @@
+{
+  "task_id": "GH-SIMPLE-005",
+  "task_name": "Get merged PR author (SDK)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created pull request #1086 in the repository anthropics/anthropic-sdk-python?",
+        "final_response": "The MCP results do not contain information about who created pull request #1086 in the repository anthropics/anthropic-sdk-python.",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "search_pull_requests",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "anthropic-sdk-python",
+                "pull_number": 1086,
+                "query": "is:pr repo:anthropics/anthropic-sdk-python 1086"
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the username of the person who created a merged pull request.",
+          "extract": "items[0].user.login"
+        },
+        "retry_count": 1,
+        "metrics": {
+          "input_tokens": 634,
+          "output_tokens": 137,
+          "total_tokens": 6031,
+          "cost": 0.00319,
+          "latency_seconds": 40.07042217254639,
+          "dirt_kb": 19.54,
+          "tool_count": 22,
+          "llm_calls": 4,
+          "tool_calls": 22,
+          "retry_count": 1,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4731,
+              "output_tokens": 529,
+              "total_tokens": 5260,
+              "cost_usd": 0.001027,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 254,
+              "output_tokens": 72,
+              "total_tokens": 326,
+              "cost_usd": 0.001038,
+              "request_bytes": 1002,
+              "response_bytes": 207,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 274,
+              "output_tokens": 30,
+              "total_tokens": 304,
+              "cost_usd": 0.000643,
+              "request_bytes": 1064,
+              "response_bytes": 60,
+              "model_name": "gpt-5.1",
+              "operation": "parameter_inference"
+            },
+            {
+              "input_tokens": 106,
+              "output_tokens": 35,
+              "total_tokens": 141,
+              "cost_usd": 0.000482,
+              "request_bytes": 436,
+              "response_bytes": 130,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 2.83,
+            "tool_kb": 12.46,
+            "langsmith_kb": 4.25,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "896dfeec-e536-4d82-8943-22b2d867d72d",
+          "sandbox_id": "64c69a24-ad18-4850-a80e-5f6d5e4db3b2",
+          "status": "completed",
+          "created_at": "2025-12-31T15:39:35+00:00",
+          "updated_at": "2025-12-31T15:39:38+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 6031,
+    "total_cost": 0.00319,
+    "total_latency_seconds": 40.07042217254639
+  },
+  "total_metrics": {
+    "total_tokens": 6031,
+    "total_cost": 0.00319,
+    "total_latency_seconds": 40.221079,
+    "execution_tokens": 6031,
+    "execution_cost": 0.00319
+  },
+  "completion": true,
+  "success": false,
+  "accuracy_score": 0.0,
+  "validation": {
+    "expected_answer": "karpetrosyan",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "The MCP results do not contain information about who created pull request #1086 in the repository anthropics/anthropic-sdk-python.",
+    "match_type": "exact",
+    "success": false
+  },
+  "timestamp": "2025-12-31T10:39:04.856406"
+}

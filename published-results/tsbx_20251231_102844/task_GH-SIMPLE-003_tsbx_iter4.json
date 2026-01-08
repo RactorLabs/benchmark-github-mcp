@@ -1,0 +1,122 @@
+{
+  "task_id": "GH-SIMPLE-003",
+  "task_name": "Get closed issue state (SDK)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Is issue #1094 in the repository anthropics/anthropic-sdk-python open or closed?",
+        "final_response": "closed",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "issue_read",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "anthropic-sdk-python",
+                "issue_number": 1094
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Check if a specific issue is open or closed.",
+          "extract": "state"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 361,
+          "output_tokens": 76,
+          "total_tokens": 5436,
+          "cost": 0.002079,
+          "latency_seconds": 31.118378162384033,
+          "dirt_kb": 13.9,
+          "tool_count": 16,
+          "llm_calls": 3,
+          "tool_calls": 16,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4737,
+              "output_tokens": 262,
+              "total_tokens": 4999,
+              "cost_usd": 0.000868,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 254,
+              "output_tokens": 66,
+              "total_tokens": 320,
+              "cost_usd": 0.000978,
+              "request_bytes": 991,
+              "response_bytes": 184,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 107,
+              "output_tokens": 10,
+              "total_tokens": 117,
+              "cost_usd": 0.000234,
+              "request_bytes": 442,
+              "response_bytes": 6,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.5899999999999999,
+            "tool_kb": 9.940000000000001,
+            "langsmith_kb": 2.38,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "c0b175b8-582d-49ae-90f2-427de7dd6b8c",
+          "sandbox_id": "f9462f90-193f-4e17-b2b3-9455de2da014",
+          "status": "completed",
+          "created_at": "2025-12-31T15:35:21+00:00",
+          "updated_at": "2025-12-31T15:35:24+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 5436,
+    "total_cost": 0.002079,
+    "total_latency_seconds": 31.118378162384033
+  },
+  "total_metrics": {
+    "total_tokens": 5436,
+    "total_cost": 0.002079,
+    "total_latency_seconds": 31.213831,
+    "execution_tokens": 5436,
+    "execution_cost": 0.002079
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "closed",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "closed",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:35:00.895204"
+}

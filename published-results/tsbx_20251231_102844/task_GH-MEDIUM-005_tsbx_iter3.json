@@ -1,0 +1,122 @@
+{
+  "task_id": "GH-MEDIUM-005",
+  "task_name": "Get merged PR author (cookbook)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created pull request #331 in the repository anthropics/anthropic-cookbook?",
+        "final_response": "byigitt",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "pull_request_read",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "anthropic-cookbook",
+                "pull_number": 331
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the username who created a merged PR.",
+          "extract": "user.login"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 362,
+          "output_tokens": 66,
+          "total_tokens": 11112,
+          "cost": 0.00324,
+          "latency_seconds": 28.041303157806396,
+          "dirt_kb": 13.91,
+          "tool_count": 16,
+          "llm_calls": 3,
+          "tool_calls": 16,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 9517,
+              "output_tokens": 1167,
+              "total_tokens": 10684,
+              "cost_usd": 0.002128,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 254,
+              "output_tokens": 54,
+              "total_tokens": 308,
+              "cost_usd": 0.000857,
+              "request_bytes": 996,
+              "response_bytes": 177,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 108,
+              "output_tokens": 12,
+              "total_tokens": 120,
+              "cost_usd": 0.000255,
+              "request_bytes": 441,
+              "response_bytes": 7,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.5799999999999998,
+            "tool_kb": 9.95,
+            "langsmith_kb": 2.37,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "3aef7b06-f992-49c0-b60d-101101d8156e",
+          "sandbox_id": "bcf0b44e-b0c4-40c5-8341-d2bdfd1463d2",
+          "status": "completed",
+          "created_at": "2025-12-31T16:09:27+00:00",
+          "updated_at": "2025-12-31T16:09:29+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 11112,
+    "total_cost": 0.00324,
+    "total_latency_seconds": 28.041303157806396
+  },
+  "total_metrics": {
+    "total_tokens": 11112,
+    "total_cost": 0.00324,
+    "total_latency_seconds": 28.138934,
+    "execution_tokens": 11112,
+    "execution_cost": 0.00324
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "byigitt",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "byigitt",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T11:09:08.985785"
+}

@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-SIMPLE-003",
+  "task_name": "Get closed issue state (SDK)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "Is issue #1094 in the repository anthropics/anthropic-sdk-python open or closed?",
+        "final_response": "closed",
+        "metrics": {
+          "input_tokens": 12352,
+          "output_tokens": 138,
+          "total_tokens": 12490,
+          "cost": 0.01682,
+          "latency_seconds": 4.59878396987915,
+          "dirt_kb": 145.2509765625,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6063,
+              "output_tokens": 37,
+              "total_tokens": 6100,
+              "cost_usd": 0.007949,
+              "request_bytes": 26447,
+              "response_bytes": 110,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 3167,
+              "output_tokens": 91,
+              "total_tokens": 3258,
+              "cost_usd": 0.004869,
+              "request_bytes": 10603,
+              "response_bytes": 350,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 3122,
+              "output_tokens": 10,
+              "total_tokens": 3132,
+              "cost_usd": 0.004002,
+              "request_bytes": 10522,
+              "response_bytes": 6,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 46.92,
+            "tool_kb": 27.97,
+            "langsmith_kb": 70.37
+          }
+        }
+      }
+    ],
+    "total_tokens": 12490,
+    "total_cost": 0.01682,
+    "total_latency_seconds": 4.59878396987915
+  },
+  "total_metrics": {
+    "total_tokens": 12490,
+    "total_cost": 0.01682,
+    "total_latency_seconds": 9.431565,
+    "execution_tokens": 12490,
+    "execution_cost": 0.01682
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "closed",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "closed",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:15:13.797007"
+}

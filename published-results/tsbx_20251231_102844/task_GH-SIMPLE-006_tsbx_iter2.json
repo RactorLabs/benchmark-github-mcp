@@ -1,0 +1,122 @@
+{
+  "task_id": "GH-SIMPLE-006",
+  "task_name": "Get merged PR state (courses)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Is pull request #101 in the repository anthropics/courses open or closed?",
+        "final_response": "closed",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "pull_request_read",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "courses",
+                "pull_number": 101
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Check if a specific pull request is open or closed.",
+          "extract": "state"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 356,
+          "output_tokens": 59,
+          "total_tokens": 5504,
+          "cost": 0.001953,
+          "latency_seconds": 29.16175389289856,
+          "dirt_kb": 13.83,
+          "tool_count": 16,
+          "llm_calls": 3,
+          "tool_calls": 16,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4746,
+              "output_tokens": 343,
+              "total_tokens": 5089,
+              "cost_usd": 0.000918,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 252,
+              "output_tokens": 49,
+              "total_tokens": 301,
+              "cost_usd": 0.000805,
+              "request_bytes": 991,
+              "response_bytes": 161,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 104,
+              "output_tokens": 10,
+              "total_tokens": 114,
+              "cost_usd": 0.00023,
+              "request_bytes": 435,
+              "response_bytes": 6,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.5499999999999998,
+            "tool_kb": 9.940000000000001,
+            "langsmith_kb": 2.33,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "3e7efc46-396e-4965-afe2-688c210973b8",
+          "sandbox_id": "c06dc30e-22d4-4615-8aa5-9182e292cf62",
+          "status": "completed",
+          "created_at": "2025-12-31T15:42:12+00:00",
+          "updated_at": "2025-12-31T15:42:14+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 5504,
+    "total_cost": 0.001953,
+    "total_latency_seconds": 29.16175389289856
+  },
+  "total_metrics": {
+    "total_tokens": 5504,
+    "total_cost": 0.001953,
+    "total_latency_seconds": 29.254169,
+    "execution_tokens": 5504,
+    "execution_cost": 0.001953
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "closed",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "closed",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:41:52.891808"
+}

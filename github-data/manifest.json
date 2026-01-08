@@ -1,0 +1,593 @@
+{
+  "metadata": {
+    "suite_name": "GitHub MCP Benchmark",
+    "version": "1.0.0",
+    "description": "Publication-ready benchmark with 20 stable tasks using frozen historical data. All ground truth is immutable (closed issues, merged PRs, specific commits).",
+    "snapshot_date": "2025-12-20",
+    "mcp_server": {
+      "type": "github",
+      "package": "@modelcontextprotocol/server-github",
+      "tool_count": 26,
+      "limitations": "Does NOT support repository metadata (stars, forks, language, archived status). Only supports issues, PRs, commits, files, and search."
+    },
+    "domain": "source_control",
+    "ground_truth_added": true,
+    "ground_truth_date": "2025-12-20T17:19:13.103296",
+    "repositories": [
+      {
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "description": "Anthropic Python SDK - moderate activity, well-maintained",
+        "snapshot_note": "Using closed issues and merged PRs from Nov-Dec 2025"
+      },
+      {
+        "owner": "anthropics",
+        "repo": "courses",
+        "description": "Educational materials - stable, low activity",
+        "snapshot_note": "Using historical closed items from 2024"
+      },
+      {
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "description": "MCP server implementations - moderate activity",
+        "snapshot_note": "Using closed issues and merged PRs from Dec 2025"
+      },
+      {
+        "owner": "anthropics",
+        "repo": "anthropic-cookbook",
+        "description": "Code examples and recipes - stable documentation repo",
+        "snapshot_note": "Using historical closed items from Nov-Dec 2025"
+      },
+      {
+        "owner": "langchain-ai",
+        "repo": "langgraphjs",
+        "description": "LangGraph JavaScript library - moderate activity",
+        "snapshot_note": "Using closed issues and merged PRs from 2025"
+      }
+    ],
+    "validation_date": "2025-12-20T17:19:13.103310"
+  },
+  "tasks": [
+    {
+      "id": "GH-SIMPLE-001",
+      "name": "Get closed issue title (SDK)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Get the title of a closed issue by number.",
+      "prompt": "What is the title of issue #1105 in the repository anthropics/anthropic-sdk-python?",
+      "expected_operations": ["get_issue"],
+      "ground_truth_config": {
+        "type": "issue_field",
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "issue_number": 1105,
+        "field": "title"
+      },
+      "ground_truth": {
+        "answer": "Adding extra_headers for the anthropic web-fetch tool causes the structured_output example to fail",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "issue_number": 1105
+      }
+    },
+    {
+      "id": "GH-SIMPLE-002",
+      "name": "Get closed issue author (SDK)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Get the username of the person who created a closed issue.",
+      "prompt": "Who created issue #1099 in the repository anthropics/anthropic-sdk-python?",
+      "expected_operations": ["get_issue"],
+      "ground_truth_config": {
+        "type": "issue_field",
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "issue_number": 1099,
+        "field": "author"
+      },
+      "ground_truth": {
+        "answer": "rokoss21",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "issue_number": 1099
+      }
+    },
+    {
+      "id": "GH-SIMPLE-003",
+      "name": "Get closed issue state (SDK)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Check if a specific issue is open or closed.",
+      "prompt": "Is issue #1094 in the repository anthropics/anthropic-sdk-python open or closed?",
+      "expected_operations": ["get_issue"],
+      "ground_truth_config": {
+        "type": "issue_field",
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "issue_number": 1094,
+        "field": "state"
+      },
+      "ground_truth": {
+        "answer": "closed",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "issue_number": 1094
+      }
+    },
+    {
+      "id": "GH-SIMPLE-004",
+      "name": "Get merged PR title (SDK)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Get the title of a merged pull request.",
+      "prompt": "What is the title of pull request #1090 in the repository anthropics/anthropic-sdk-python?",
+      "expected_operations": ["get_pull_request"],
+      "ground_truth_config": {
+        "type": "pr_field",
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "pr_number": 1090,
+        "field": "title"
+      },
+      "ground_truth": {
+        "answer": "feat: allow raw JSON schema to be passed to `messages.stream()`",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "pr_number": 1090
+      }
+    },
+    {
+      "id": "GH-SIMPLE-005",
+      "name": "Get merged PR author (SDK)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Get the username of the person who created a merged pull request.",
+      "prompt": "Who created pull request #1086 in the repository anthropics/anthropic-sdk-python?",
+      "expected_operations": ["get_pull_request"],
+      "ground_truth_config": {
+        "type": "pr_field",
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "pr_number": 1086,
+        "field": "author"
+      },
+      "ground_truth": {
+        "answer": "karpetrosyan",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "pr_number": 1086
+      }
+    },
+    {
+      "id": "GH-SIMPLE-006",
+      "name": "Get merged PR state (courses)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Check if a specific pull request is open or closed.",
+      "prompt": "Is pull request #101 in the repository anthropics/courses open or closed?",
+      "expected_operations": ["get_pull_request"],
+      "ground_truth_config": {
+        "type": "pr_field",
+        "owner": "anthropics",
+        "repo": "courses",
+        "pr_number": 101,
+        "field": "state"
+      },
+      "ground_truth": {
+        "answer": "closed",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "courses",
+        "pr_number": 101
+      }
+    },
+    {
+      "id": "GH-SIMPLE-007",
+      "name": "Get closed issue title (MCP servers)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Get the title of a closed issue.",
+      "prompt": "What is the title of issue #3128 in the repository modelcontextprotocol/servers?",
+      "expected_operations": ["get_issue"],
+      "ground_truth_config": {
+        "type": "issue_field",
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "issue_number": 3128,
+        "field": "title"
+      },
+      "ground_truth": {
+        "answer": "Jira MCP: Return media collection ID from attach_file_to_issue for proper ADF embedding",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "issue_number": 3128
+      }
+    },
+    {
+      "id": "GH-SIMPLE-008",
+      "name": "Get closed issue author (cookbook)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Get the username of who created a closed issue.",
+      "prompt": "Who created issue #322 in the repository anthropics/anthropic-cookbook?",
+      "expected_operations": ["get_issue"],
+      "ground_truth_config": {
+        "type": "issue_field",
+        "owner": "anthropics",
+        "repo": "anthropic-cookbook",
+        "issue_number": 322,
+        "field": "author"
+      },
+      "ground_truth": {
+        "answer": "PedramNavid",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-cookbook",
+        "issue_number": 322
+      }
+    },
+    {
+      "id": "GH-SIMPLE-009",
+      "name": "Get merged PR title (langgraphjs)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Get the title of a merged pull request.",
+      "prompt": "What is the title of pull request #1830 in the repository langchain-ai/langgraphjs?",
+      "expected_operations": ["get_pull_request"],
+      "ground_truth_config": {
+        "type": "pr_field",
+        "owner": "langchain-ai",
+        "repo": "langgraphjs",
+        "pr_number": 1830,
+        "field": "title"
+      },
+      "ground_truth": {
+        "answer": "chore: add trusted publishing",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "langchain-ai",
+        "repo": "langgraphjs",
+        "pr_number": 1830
+      }
+    },
+    {
+      "id": "GH-SIMPLE-010",
+      "name": "Get closed issue state (langgraphjs)",
+      "level": 1,
+      "difficulty": 1,
+      "type": ["read"],
+      "description": "Check if a specific issue is open or closed.",
+      "prompt": "Is issue #1795 in the repository langchain-ai/langgraphjs open or closed?",
+      "expected_operations": ["get_issue"],
+      "ground_truth_config": {
+        "type": "issue_field",
+        "owner": "langchain-ai",
+        "repo": "langgraphjs",
+        "issue_number": 1795,
+        "field": "state"
+      },
+      "ground_truth": {
+        "answer": "closed",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "langchain-ai",
+        "repo": "langgraphjs",
+        "issue_number": 1795
+      }
+    },
+    {
+      "id": "GH-MEDIUM-001",
+      "name": "Get commit message by SHA (SDK)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the commit message for a specific commit SHA.",
+      "prompt": "What is the commit message for commit 8f774a7 in anthropics/anthropic-sdk-python?",
+      "expected_operations": ["get_commit"],
+      "ground_truth_config": {
+        "type": "commit_field",
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "commit": "8f774a720d583ad96caed924e9a7019f0bcf67fc",
+        "field": "message"
+      },
+      "ground_truth": {
+        "answer": "fix(compat): update signatures of `model_dump` and `model_dump_json` for Pydantic v1",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "commit_sha": "8f774a720d583ad96caed924e9a7019f0bcf67fc"
+      }
+    },
+    {
+      "id": "GH-MEDIUM-002",
+      "name": "Get commit author by SHA (SDK)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the author name for a specific commit SHA.",
+      "prompt": "Who authored commit 0a65721 in anthropics/anthropic-sdk-python?",
+      "expected_operations": ["get_commit"],
+      "ground_truth_config": {
+        "type": "commit_field",
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "commit": "0a65721565e2624de634b2ffc1c39cbf2ff7b2f7",
+        "field": "author"
+      },
+      "ground_truth": {
+        "answer": "stainless-app[bot]",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-sdk-python",
+        "commit_sha": "0a65721565e2624de634b2ffc1c39cbf2ff7b2f7"
+      }
+    },
+    {
+      "id": "GH-MEDIUM-003",
+      "name": "Get commit message by SHA (courses)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the commit message for a specific commit SHA.",
+      "prompt": "What is the commit message for commit 4269117 in anthropics/courses?",
+      "expected_operations": ["get_commit"],
+      "ground_truth_config": {
+        "type": "commit_field",
+        "owner": "anthropics",
+        "repo": "courses",
+        "commit": "42691177ebd290da149e1b973a6051426cfd9435",
+        "field": "message"
+      },
+      "ground_truth": {
+        "answer": "FIX: fix typo",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "courses",
+        "commit_sha": "42691177ebd290da149e1b973a6051426cfd9435"
+      }
+    },
+    {
+      "id": "GH-MEDIUM-004",
+      "name": "Get commit author by SHA (MCP servers)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the author name for a specific commit SHA.",
+      "prompt": "Who authored commit 70feb6f in modelcontextprotocol/servers?",
+      "expected_operations": ["get_commit"],
+      "ground_truth_config": {
+        "type": "commit_field",
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "commit": "70feb6f2b0062b586ff4e18fbd0ffb97bf24705f",
+        "field": "author"
+      },
+      "ground_truth": {
+        "answer": "cliffhall",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "commit_sha": "70feb6f2b0062b586ff4e18fbd0ffb97bf24705f"
+      }
+    },
+    {
+      "id": "GH-MEDIUM-005",
+      "name": "Get merged PR author (cookbook)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the username who created a merged PR.",
+      "prompt": "Who created pull request #331 in the repository anthropics/anthropic-cookbook?",
+      "expected_operations": ["get_pull_request"],
+      "ground_truth_config": {
+        "type": "pr_field",
+        "owner": "anthropics",
+        "repo": "anthropic-cookbook",
+        "pr_number": 331,
+        "field": "author"
+      },
+      "ground_truth": {
+        "answer": "byigitt",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-cookbook",
+        "pr_number": 331
+      }
+    },
+    {
+      "id": "GH-MEDIUM-006",
+      "name": "Get commit message by SHA (cookbook)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the commit message for a specific commit SHA.",
+      "prompt": "What is the commit message for commit b058122 in anthropics/anthropic-cookbook?",
+      "expected_operations": ["get_commit"],
+      "ground_truth_config": {
+        "type": "commit_field",
+        "owner": "anthropics",
+        "repo": "anthropic-cookbook",
+        "commit": "b058122e6fb2c0ca61e50725a170f2d5ccd5108a",
+        "field": "message"
+      },
+      "ground_truth": {
+        "answer": "Merge branch 'henry/10-16-tool-search-tool-cookbook' into zh/adds-all-cookbooks",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "anthropic-cookbook",
+        "commit_sha": "b058122e6fb2c0ca61e50725a170f2d5ccd5108a"
+      }
+    },
+    {
+      "id": "GH-MEDIUM-007",
+      "name": "Get closed issue with bug label (MCP servers)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the title of a closed issue that has a bug label.",
+      "prompt": "What is the title of issue #3118 in the repository modelcontextprotocol/servers?",
+      "expected_operations": ["get_issue"],
+      "ground_truth_config": {
+        "type": "issue_field",
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "issue_number": 3118,
+        "field": "title"
+      },
+      "ground_truth": {
+        "answer": "HTTP 500 when running agentgateway in docker container",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "issue_number": 3118,
+        "note": "This closed issue has the 'bug' label"
+      }
+    },
+    {
+      "id": "GH-MEDIUM-008",
+      "name": "Get commit author by SHA (langgraphjs)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the author name for a specific commit SHA.",
+      "prompt": "Who authored commit e19e76c in langchain-ai/langgraphjs?",
+      "expected_operations": ["get_commit"],
+      "ground_truth_config": {
+        "type": "commit_field",
+        "owner": "langchain-ai",
+        "repo": "langgraphjs",
+        "commit": "e19e76c0539f3e49f2794ed4b3543151c71933c9",
+        "field": "author"
+      },
+      "ground_truth": {
+        "answer": "David Duong",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "langchain-ai",
+        "repo": "langgraphjs",
+        "commit_sha": "e19e76c0539f3e49f2794ed4b3543151c71933c9"
+      }
+    },
+    {
+      "id": "GH-MEDIUM-009",
+      "name": "Get merged PR title (MCP servers)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the title of a merged pull request.",
+      "prompt": "What is the title of pull request #3140 in the repository modelcontextprotocol/servers?",
+      "expected_operations": ["get_pull_request"],
+      "ground_truth_config": {
+        "type": "pr_field",
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "pr_number": 3140,
+        "field": "title"
+      },
+      "ground_truth": {
+        "answer": "fix: use --frozen instead of --locked in release workflow",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "modelcontextprotocol",
+        "repo": "servers",
+        "pr_number": 3140
+      }
+    },
+    {
+      "id": "GH-MEDIUM-010",
+      "name": "Get closed issue author (courses)",
+      "level": 2,
+      "difficulty": 2,
+      "type": ["read"],
+      "description": "Get the username who created a closed issue.",
+      "prompt": "Who created issue #79 in the repository anthropics/courses?",
+      "expected_operations": ["get_issue"],
+      "ground_truth_config": {
+        "type": "issue_field",
+        "owner": "anthropics",
+        "repo": "courses",
+        "issue_number": 79,
+        "field": "author"
+      },
+      "ground_truth": {
+        "answer": "hesreallyhim",
+        "answer_format": "string",
+        "validation_strategy": {
+          "type": "exact_match"
+        },
+        "owner": "anthropics",
+        "repo": "courses",
+        "issue_number": 79
+      }
+    }
+  ]
+}

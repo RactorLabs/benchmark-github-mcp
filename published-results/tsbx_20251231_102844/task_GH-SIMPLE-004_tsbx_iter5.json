@@ -1,0 +1,122 @@
+{
+  "task_id": "GH-SIMPLE-004",
+  "task_name": "Get merged PR title (SDK)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of pull request #1090 in the repository anthropics/anthropic-sdk-python?",
+        "final_response": "feat: allow raw JSON schema to be passed to `messages.stream()`",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "pull_request_read",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "anthropic-sdk-python",
+                "pull_number": 1090
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the title of a merged pull request.",
+          "extract": "title"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 379,
+          "output_tokens": 110,
+          "total_tokens": 5807,
+          "cost": 0.002662,
+          "latency_seconds": 27.85286808013916,
+          "dirt_kb": 14.5,
+          "tool_count": 18,
+          "llm_calls": 3,
+          "tool_calls": 18,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4673,
+              "output_tokens": 645,
+              "total_tokens": 5318,
+              "cost_usd": 0.001088,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 257,
+              "output_tokens": 87,
+              "total_tokens": 344,
+              "cost_usd": 0.001191,
+              "request_bytes": 1008,
+              "response_bytes": 264,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 122,
+              "output_tokens": 23,
+              "total_tokens": 145,
+              "cost_usd": 0.000383,
+              "request_bytes": 509,
+              "response_bytes": 63,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.8,
+            "tool_kb": 10.0,
+            "langsmith_kb": 2.7,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "e14e4dd1-eeb4-4185-9e5a-f79043934773",
+          "sandbox_id": "1bb82714-d9f4-4b13-9a39-41811fd7a494",
+          "status": "completed",
+          "created_at": "2025-12-31T15:38:26+00:00",
+          "updated_at": "2025-12-31T15:38:29+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 5807,
+    "total_cost": 0.002662,
+    "total_latency_seconds": 27.85286808013916
+  },
+  "total_metrics": {
+    "total_tokens": 5807,
+    "total_cost": 0.002662,
+    "total_latency_seconds": 27.950517,
+    "execution_tokens": 5807,
+    "execution_cost": 0.002662
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "feat: allow raw JSON schema to be passed to `messages.stream()`",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "feat: allow raw JSON schema to be passed to `messages.stream()`",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:38:08.014689"
+}

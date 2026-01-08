@@ -1,0 +1,91 @@
+{
+  "task_id": "GH-SIMPLE-001",
+  "task_name": "Get closed issue title (SDK)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "conventional",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "conventional",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of issue #1105 in the repository anthropics/anthropic-sdk-python?",
+        "final_response": "Adding extra_headers for the anthropic web-fetch tool causes the structured_output example to fail",
+        "metrics": {
+          "input_tokens": 10851,
+          "output_tokens": 179,
+          "total_tokens": 11030,
+          "cost": 0.015354,
+          "latency_seconds": 6.491006851196289,
+          "dirt_kb": 131.521484375,
+          "tool_count": 26,
+          "llm_calls": 3,
+          "tool_calls": 3,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 6064,
+              "output_tokens": 55,
+              "total_tokens": 6119,
+              "cost_usd": 0.00813,
+              "request_bytes": 26450,
+              "response_bytes": 140,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2416,
+              "output_tokens": 98,
+              "total_tokens": 2514,
+              "cost_usd": 0.004,
+              "request_bytes": 8186,
+              "response_bytes": 383,
+              "model_name": "gpt-5.1",
+              "operation": null
+            },
+            {
+              "input_tokens": 2371,
+              "output_tokens": 26,
+              "total_tokens": 2397,
+              "cost_usd": 0.003224,
+              "request_bytes": 8105,
+              "response_bytes": 98,
+              "model_name": "gpt-5.1",
+              "operation": null
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 42.35,
+            "tool_kb": 25.66,
+            "langsmith_kb": 63.52
+          }
+        }
+      }
+    ],
+    "total_tokens": 11030,
+    "total_cost": 0.015354,
+    "total_latency_seconds": 6.491006851196289
+  },
+  "total_metrics": {
+    "total_tokens": 11030,
+    "total_cost": 0.015354,
+    "total_latency_seconds": 11.989035,
+    "execution_tokens": 11030,
+    "execution_cost": 0.015354
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "Adding extra_headers for the anthropic web-fetch tool causes the structured_output example to fail",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "Adding extra_headers for the anthropic web-fetch tool causes the structured_output example to fail",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:13:15.087850"
+}

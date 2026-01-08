@@ -1,0 +1,122 @@
+{
+  "task_id": "GH-MEDIUM-010",
+  "task_name": "Get closed issue author (courses)",
+  "task_level": 2,
+  "task_difficulty": 2,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Who created issue #79 in the repository anthropics/courses?",
+        "final_response": "hesreallyhim",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "issue_read",
+              "arguments": {
+                "method": "get",
+                "owner": "anthropics",
+                "repo": "courses",
+                "issue_number": 79
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the username who created a closed issue.",
+          "extract": "user.login"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 351,
+          "output_tokens": 75,
+          "total_tokens": 5592,
+          "cost": 0.002152,
+          "latency_seconds": 30.350990056991577,
+          "dirt_kb": 13.93,
+          "tool_count": 20,
+          "llm_calls": 3,
+          "tool_calls": 20,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4748,
+              "output_tokens": 418,
+              "total_tokens": 5166,
+              "cost_usd": 0.000963,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 248,
+              "output_tokens": 63,
+              "total_tokens": 311,
+              "cost_usd": 0.00094,
+              "request_bytes": 970,
+              "response_bytes": 174,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 103,
+              "output_tokens": 12,
+              "total_tokens": 115,
+              "cost_usd": 0.000249,
+              "request_bytes": 427,
+              "response_bytes": 12,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.54,
+            "tool_kb": 10.06,
+            "langsmith_kb": 2.32,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "5db2aa9c-f05d-4ac8-a615-abff1963b682",
+          "sandbox_id": "a5c7628d-5409-444e-9304-e3ccb96bd9bd",
+          "status": "completed",
+          "created_at": "2025-12-31T16:25:29+00:00",
+          "updated_at": "2025-12-31T16:25:32+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 5592,
+    "total_cost": 0.002152,
+    "total_latency_seconds": 30.350990056991577
+  },
+  "total_metrics": {
+    "total_tokens": 5592,
+    "total_cost": 0.002152,
+    "total_latency_seconds": 30.481651,
+    "execution_tokens": 5592,
+    "execution_cost": 0.002152
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "hesreallyhim",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "hesreallyhim",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T11:25:08.757222"
+}

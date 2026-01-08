@@ -1,0 +1,122 @@
+{
+  "task_id": "GH-SIMPLE-010",
+  "task_name": "Get closed issue state (langgraphjs)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "Is issue #1795 in the repository langchain-ai/langgraphjs open or closed?",
+        "final_response": "closed",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "issue_read",
+              "arguments": {
+                "method": "get",
+                "owner": "langchain-ai",
+                "repo": "langgraphjs",
+                "issue_number": 1795
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Check if a specific issue is open or closed.",
+          "extract": "state"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 359,
+          "output_tokens": 95,
+          "total_tokens": 5715,
+          "cost": 0.002423,
+          "latency_seconds": 27.533433198928833,
+          "dirt_kb": 14.01,
+          "tool_count": 16,
+          "llm_calls": 3,
+          "tool_calls": 16,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4739,
+              "output_tokens": 522,
+              "total_tokens": 5261,
+              "cost_usd": 0.001024,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 253,
+              "output_tokens": 85,
+              "total_tokens": 338,
+              "cost_usd": 0.001166,
+              "request_bytes": 984,
+              "response_bytes": 251,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 106,
+              "output_tokens": 10,
+              "total_tokens": 116,
+              "cost_usd": 0.000233,
+              "request_bytes": 435,
+              "response_bytes": 6,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.64,
+            "tool_kb": 9.92,
+            "langsmith_kb": 2.46,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "ab571446-3609-4811-9a6e-34fcba537f02",
+          "sandbox_id": "0301d91a-0bcb-4b1d-aa8e-bfa1199b423d",
+          "status": "completed",
+          "created_at": "2025-12-31T15:53:41+00:00",
+          "updated_at": "2025-12-31T15:53:45+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 5715,
+    "total_cost": 0.002423,
+    "total_latency_seconds": 27.533433198928833
+  },
+  "total_metrics": {
+    "total_tokens": 5715,
+    "total_cost": 0.002423,
+    "total_latency_seconds": 27.649743,
+    "execution_tokens": 5715,
+    "execution_cost": 0.002423
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "closed",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "closed",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:53:23.043306"
+}

@@ -1,0 +1,127 @@
+{
+  "task_id": "GH-SIMPLE-007",
+  "task_name": "Get closed issue title (MCP servers)",
+  "task_level": 1,
+  "task_difficulty": 1,
+  "task_type": [
+    "read"
+  ],
+  "scenario": "tsbx",
+  "execution_model": "gpt-5.1",
+  "execution": {
+    "sub_task_results": [
+      {
+        "scenario": "tsbx-programmatic",
+        "execution_model": "gpt-5.1",
+        "user_request": "What is the title of issue #3128 in the repository modelcontextprotocol/servers?",
+        "final_response": "Jira MCP: Return media collection ID from attach_file_to_issue for proper ADF embedding",
+        "programmatic_payload": {
+          "server": "github",
+          "calls": [
+            {
+              "tool": "issue_read",
+              "arguments": {
+                "method": "get",
+                "owner": "modelcontextprotocol",
+                "repo": "servers",
+                "issue_number": 3128
+              }
+            }
+          ],
+          "mode": "code_exec",
+          "task": "Get the title of a closed issue.",
+          "extract": "title"
+        },
+        "retry_count": 0,
+        "metrics": {
+          "input_tokens": 376,
+          "output_tokens": 76,
+          "total_tokens": 5547,
+          "cost": 0.002155,
+          "latency_seconds": 28.43081760406494,
+          "dirt_kb": 14.19,
+          "tool_count": 16,
+          "llm_calls": 3,
+          "tool_calls": 16,
+          "retry_count": 0,
+          "llm_calls_detail": [
+            {
+              "input_tokens": 4738,
+              "output_tokens": 357,
+              "total_tokens": 5095,
+              "cost_usd": 0.000925,
+              "request_bytes": 0,
+              "response_bytes": 0,
+              "model_name": "gpt-oss-120b",
+              "operation": "tsbx_tool_recommendation"
+            },
+            {
+              "input_tokens": 253,
+              "output_tokens": 49,
+              "total_tokens": 302,
+              "cost_usd": 0.000806,
+              "request_bytes": 991,
+              "response_bytes": 166,
+              "model_name": "gpt-5.1",
+              "operation": "programmatic_planning"
+            },
+            {
+              "input_tokens": 123,
+              "output_tokens": 27,
+              "total_tokens": 150,
+              "cost_usd": 0.000424,
+              "request_bytes": 523,
+              "response_bytes": 87,
+              "model_name": "gpt-5.1",
+              "operation": "answer_synthesis"
+            }
+          ],
+          "dirt_breakdown": {
+            "llm_kb": 1.73,
+            "tool_kb": 9.879999999999999,
+            "langsmith_kb": 2.59,
+            "tsbx_estimated_kb": 0
+          }
+        },
+        "task_metadata": {
+          "task_id": "b57116ac-c28d-48ab-ab03-0911571a94ad",
+          "sandbox_id": "5ebd1679-148f-4b33-8f5d-5fd810b83589",
+          "status": "completed",
+          "created_at": "2025-12-31T15:44:07+00:00",
+          "updated_at": "2025-12-31T15:44:11+00:00",
+          "segment_count": 0,
+          "input_items": 0,
+          "output_items": 0,
+          "timeout_seconds": 3600
+        }
+      }
+    ],
+    "total_tokens": 5547,
+    "total_cost": 0.002155,
+    "total_latency_seconds": 28.43081760406494
+  },
+  "total_metrics": {
+    "total_tokens": 38311,
+    "total_cost": 0.012811,
+    "total_latency_seconds": 148.934674,
+    "execution_tokens": 38311,
+    "execution_cost": 0.012811,
+    "avg_tokens_per_iteration": 7662,
+    "avg_cost_per_iteration": 0.0025621999999999997,
+    "avg_latency_per_iteration": 29.7869348
+  },
+  "completion": true,
+  "success": true,
+  "accuracy_score": 1.0,
+  "validation": {
+    "expected_answer": "Jira MCP: Return media collection ID from attach_file_to_issue for proper ADF embedding",
+    "answer_format": "string",
+    "validation_strategy": "exact_match",
+    "actual_answer": "Jira MCP: Return media collection ID from attach_file_to_issue for proper ADF embedding",
+    "match_type": "exact",
+    "success": true
+  },
+  "timestamp": "2025-12-31T10:43:49.158219",
+  "iterations": 5,
+  "success_rate_across_iterations": 1.0
+}
